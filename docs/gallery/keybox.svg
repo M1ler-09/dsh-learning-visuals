@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="436" viewBox="0 0 760 436" role="img" aria-label="重点方框示例：关键结论" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', system-ui, sans-serif">
+  <rect x="0" y="0" width="760" height="436" fill="#0b0f17"/>
+  <title>重点方框（keybox）示例：关键结论</title>
+  <defs>
+    <linearGradient id="kb-card-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2f2925"/>
+      <stop offset="1" stop-color="#1b1e26"/>
+    </linearGradient>
+  </defs>
+  <g>
+    <rect x="30" y="26" width="16" height="16" rx="3.5" fill="none" stroke="#d98a1a" stroke-width="1.7"/>
+    <path d="M34 31h8M34 35h6M34 39h7" fill="none" stroke="#d98a1a" stroke-width="1.5" stroke-linecap="round"/>
+    <text x="54" y="34" fill="#e8a13a" font-size="15" font-weight="700" letter-spacing="0.6" dominant-baseline="middle">关键结论</text>
+    <text x="732" y="34" fill="#6f7d98" font-size="12" text-anchor="end" dominant-baseline="middle">keybox 围栏</text>
+  </g>
+  <g>
+    <rect x="28" y="58" width="704" height="108" rx="14" fill="url(#kb-card-bg)" stroke="#8a6533" stroke-width="1.2"/>
+    <rect x="29.5" y="68" width="5" height="88" rx="2.5" fill="#ffb454"/>
+    <circle cx="67" cy="82" r="11" fill="#43331f"/>
+    <text x="67" y="82" fill="#e8a13a" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="middle">1</text>
+    <text x="86" y="82" fill="#e8a13a" font-size="13" font-weight="700" letter-spacing="0.6" dominant-baseline="middle">临界值</text>
+    <text x="56" y="117" fill="#eef2f8" font-size="24" font-weight="500" font-family="Cambria Math, 'STIX Two Math', 'Times New Roman', Georgia, serif" dominant-baseline="middle">t* = invT(0.975, 15) ≈ 2.131</text>
+    <text x="56" y="147" fill="#98a4bb" font-size="15" dominant-baseline="middle">自由度 df = n − 1 = 15；单侧尾部面积 α/2 = 0.025</text>
+  </g>
+  <g>
+    <rect x="28" y="180" width="704" height="108" rx="14" fill="url(#kb-card-bg)" stroke="#8a6533" stroke-width="1.2"/>
+    <rect x="29.5" y="190" width="5" height="88" rx="2.5" fill="#ffb454"/>
+    <circle cx="67" cy="204" r="11" fill="#43331f"/>
+    <text x="67" y="204" fill="#e8a13a" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="middle">2</text>
+    <text x="86" y="204" fill="#e8a13a" font-size="13" font-weight="700" letter-spacing="0.6" dominant-baseline="middle">置信区间</text>
+    <text x="56" y="239" fill="#eef2f8" font-size="24" font-weight="500" font-family="Cambria Math, 'STIX Two Math', 'Times New Roman', Georgia, serif" dominant-baseline="middle">x̄ ± t* · s/√n</text>
+    <text x="56" y="269" fill="#98a4bb" font-size="15" dominant-baseline="middle">s/√n 是样本均值的标准误；自由度越小，t 分布尾部越厚</text>
+  </g>
+  <g>
+    <rect x="28" y="302" width="704" height="108" rx="14" fill="url(#kb-card-bg)" stroke="#8a6533" stroke-width="1.2"/>
+    <rect x="29.5" y="312" width="5" height="88" rx="2.5" fill="#ffb454"/>
+    <circle cx="67" cy="326" r="11" fill="#43331f"/>
+    <text x="67" y="326" fill="#e8a13a" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="middle">3</text>
+    <text x="86" y="326" fill="#e8a13a" font-size="13" font-weight="700" letter-spacing="0.6" dominant-baseline="middle">结论</text>
+    <text x="56" y="361" fill="#eef2f8" font-size="23" font-weight="500" font-family="Cambria Math, 'STIX Two Math', 'Times New Roman', Georgia, serif" dominant-baseline="middle">95% 置信区间：18% ± 4% → [14%, 22%]</text>
+    <text x="56" y="391" fill="#98a4bb" font-size="15" dominant-baseline="middle">区间宽度 = 2 × ME = 8%；样本量翻倍时，ME 缩小为 1/√2</text>
+  </g>
+</svg>

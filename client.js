@@ -94,6 +94,50 @@ window.__ModuleLoader__.load({
         'disk.caption': '将圆盘分割成无数个半径为 r、厚度为 dr 的同心圆环。',
         'key.defaultTitle': '关键结论',
         'key.step': '步骤',
+        'settings.title': '图解学习',
+        'settings.subtitle': '在回答里自动生成互动例图、物理 / 数学示意图和重点方框。',
+        'settings.section.output': '输出内容',
+        'settings.section.prompt': '提示词与数量限制',
+        'settings.section.update': '更新检查',
+        'settings.promptEnabled.label': '注入学习提示词',
+        'settings.promptEnabled.desc': '开启后，模型会在讲解和解题时自动输出 visual / schematic / keybox 块。',
+        'settings.renderInteractive.label': '渲染互动例图',
+        'settings.renderInteractive.desc': 'normal、critical、interval、plot、incline、gaussCylinder、unitCircle、triangle、chargedDisk。',
+        'settings.renderSchematic.label': '渲染静态示意图',
+        'settings.renderSchematic.desc': 'schematic / ```schematic：高斯面、受力图、圆盘分割、电路、光路等。',
+        'settings.renderKeybox.label': '渲染重点方框',
+        'settings.renderKeybox.desc': 'keybox：突出关键公式、步骤、结论与易错点。',
+        'settings.maxVisuals.label': '每次最多图示数',
+        'settings.maxVisuals.desc': '写入提示词，约束模型每次回答的 visual 数量。',
+        'settings.maxKeyboxes.label': '每次最多方框数',
+        'settings.maxKeyboxes.desc': '写入提示词，约束模型每次回答的 keybox 数量。',
+        'settings.preferSchematic.label': '物理题优先示意图',
+        'settings.preferSchematic.desc': '需要画图理解时，优先输出带标注的 schematic。',
+        'settings.autoCheck.label': '自动检查更新',
+        'settings.autoCheck.desc': '打开设置页时自动访问 GitHub Releases 检查新版本。',
+        'settings.save': '保存设置',
+        'settings.saving': '保存中…',
+        'settings.reset': '恢复默认',
+        'settings.saved': '设置已保存',
+        'settings.dirty': '有未保存的修改',
+        'settings.saveFailed': '保存失败：',
+        'settings.rejected': '保存被拒绝，请刷新后重试。',
+        'settings.loading': '正在读取配置…',
+        'settings.unavailable': '当前版本没有提供配置服务，无法编辑设置。',
+        'settings.readonly': '当前配置为只读。',
+        'settings.currentVersion': '当前版本',
+        'settings.latestVersion': '最新版本',
+        'settings.checkUpdate': '检查更新',
+        'settings.checking': '正在检查…',
+        'settings.latest': '已是最新版本',
+        'settings.updateAvailable': '发现新版本',
+        'settings.checkFailed': '检查失败：',
+        'settings.noRelease': '暂未找到 Release 信息',
+        'settings.releasePage': 'Release 页面',
+        'settings.githubRepo': 'GitHub 仓库',
+        'settings.checkedAt': '上次检查：',
+        'settings.footnote': '设置会写入 DSH profile 配置，提示词与渲染层即时生效，无需重启。',
+        'settings.summary': 'v1.2.0 · 互动图 / 示意图 / 重点方框 · 可在插件页配置',
       },
       en: {
         'badge.figure': 'Interactive figure',
@@ -181,6 +225,50 @@ window.__ModuleLoader__.load({
         'disk.caption': 'Split the disk into concentric rings of radius r and thickness dr.',
         'key.defaultTitle': 'Key takeaway',
         'key.step': 'Step',
+        'settings.title': 'Learning Visuals',
+        'settings.subtitle': 'Interactive figures, physics / math schematics and key boxes for answers.',
+        'settings.section.output': 'Outputs',
+        'settings.section.prompt': 'Prompt & limits',
+        'settings.section.update': 'Updates',
+        'settings.promptEnabled.label': 'Inject learning prompt',
+        'settings.promptEnabled.desc': 'Let the model automatically emit visual / schematic / keybox blocks in explanations and solutions.',
+        'settings.renderInteractive.label': 'Render interactive figures',
+        'settings.renderInteractive.desc': 'normal, critical, interval, plot, incline, gaussCylinder, unitCircle, triangle, chargedDisk.',
+        'settings.renderSchematic.label': 'Render schematics',
+        'settings.renderSchematic.desc': 'schematic / ```schematic: Gaussian surfaces, force diagrams, disk rings, circuits, optics and more.',
+        'settings.renderKeybox.label': 'Render key boxes',
+        'settings.renderKeybox.desc': 'keybox: highlight key formulas, steps, answers and pitfalls.',
+        'settings.maxVisuals.label': 'Max figures per answer',
+        'settings.maxVisuals.desc': 'Written into the prompt as a limit for visual blocks.',
+        'settings.maxKeyboxes.label': 'Max key boxes per answer',
+        'settings.maxKeyboxes.desc': 'Written into the prompt as a limit for keybox blocks.',
+        'settings.preferSchematic.label': 'Prefer schematics for physics',
+        'settings.preferSchematic.desc': 'When a diagram helps, prioritize annotated schematic drawings.',
+        'settings.autoCheck.label': 'Check updates automatically',
+        'settings.autoCheck.desc': 'Check GitHub Releases when opening this settings page.',
+        'settings.save': 'Save settings',
+        'settings.saving': 'Saving…',
+        'settings.reset': 'Reset to defaults',
+        'settings.saved': 'Settings saved',
+        'settings.dirty': 'Unsaved changes',
+        'settings.saveFailed': 'Save failed: ',
+        'settings.rejected': 'The save was rejected; refresh and try again.',
+        'settings.loading': 'Loading configuration…',
+        'settings.unavailable': 'The configuration service is unavailable in this host.',
+        'settings.readonly': 'Configuration is read-only.',
+        'settings.currentVersion': 'Current version',
+        'settings.latestVersion': 'Latest version',
+        'settings.checkUpdate': 'Check for updates',
+        'settings.checking': 'Checking…',
+        'settings.latest': 'You are on the latest version',
+        'settings.updateAvailable': 'Update available',
+        'settings.checkFailed': 'Check failed: ',
+        'settings.noRelease': 'No release information found',
+        'settings.releasePage': 'Release page',
+        'settings.githubRepo': 'GitHub repository',
+        'settings.checkedAt': 'Last checked: ',
+        'settings.footnote': 'Settings are saved to the DSH profile; prompt and renderers update live without restarting.',
+        'settings.summary': 'v1.2.0 · interactive, schematic & keybox rendering',
       },
     }
 
@@ -192,6 +280,84 @@ window.__ModuleLoader__.load({
         }
       } catch (e) { /* fall through */ }
       return DICTS.zh[key] || key
+    }
+
+    const PLUGIN_VERSION = '1.2.0'
+    const PACKAGE_NAME = 'dsh-learning-visuals'
+    const ROW_ID = 'learning-visuals'
+    const ROW_CONFIG_KEY = PACKAGE_NAME + '#' + ROW_ID
+    const UPDATE_REPO = 'M1ler-09/dsh-learning-visuals'
+    const SETTING_KEYS = [
+      'promptEnabled', 'renderInteractive', 'renderSchematic', 'renderKeybox',
+      'maxVisuals', 'maxKeyboxes', 'preferSchematic', 'autoCheckUpdates',
+    ]
+
+    function normalizeSettings(value) {
+      const src = value && typeof value === 'object' && !Array.isArray(value) ? value : {}
+      const bool = (key, fallback) => (typeof src[key] === 'boolean' ? src[key] : fallback)
+      const int = (key, fallback, min, max) => {
+        const n = Number(src[key])
+        return Number.isFinite(n) ? Math.min(max, Math.max(min, Math.round(n))) : fallback
+      }
+      return {
+        promptEnabled: bool('promptEnabled', true),
+        renderInteractive: bool('renderInteractive', true),
+        renderSchematic: bool('renderSchematic', true),
+        renderKeybox: bool('renderKeybox', true),
+        maxVisuals: int('maxVisuals', 2, 1, 4),
+        maxKeyboxes: int('maxKeyboxes', 4, 1, 6),
+        preferSchematic: bool('preferSchematic', true),
+        autoCheckUpdates: bool('autoCheckUpdates', true),
+      }
+    }
+
+    function makeConfigState() {
+      const state = {
+        value: normalizeSettings({}),
+        listeners: new Set(),
+        form: null,
+        unsubscribe: null,
+        getSnapshot() { return state.value },
+        subscribe(listener) {
+          state.listeners.add(listener)
+          return () => { state.listeners.delete(listener) }
+        },
+      }
+      return state
+    }
+    const configState = makeConfigState()
+
+    function attachConfigForm(form) {
+      if (!form || typeof form.getSnapshot !== 'function') return
+      if (configState.unsubscribe) {
+        try { configState.unsubscribe() } catch (e) { /* ignore */ }
+        configState.unsubscribe = null
+      }
+      configState.form = form
+      const sync = () => {
+        let snap
+        try { snap = form.getSnapshot() } catch (e) { return }
+        if (!snap || snap.status === 'loading') return
+        const next = normalizeSettings(snap.value)
+        if (JSON.stringify(next) === JSON.stringify(configState.value)) return
+        configState.value = next
+        configState.listeners.forEach((listener) => {
+          try { listener() } catch (e) { /* ignore */ }
+        })
+      }
+      sync()
+      if (typeof form.subscribe === 'function') configState.unsubscribe = form.subscribe(sync)
+    }
+
+    const useSyncExternalStore = typeof React.useSyncExternalStore === 'function'
+      ? (subscribe, getSnapshot, getServerSnapshot) => React.useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot)
+      : (subscribe, getSnapshot) => {
+          const [snap, setSnap] = useState(getSnapshot)
+          useEffect(() => subscribe(() => setSnap(getSnapshot())), [subscribe, getSnapshot])
+          return snap
+        }
+    function useConfigSettings() {
+      return useSyncExternalStore(configState.subscribe, configState.getSnapshot, configState.getSnapshot)
     }
 
     const CSS = `
@@ -292,6 +458,61 @@ window.__ModuleLoader__.load({
 }
 `
 
+    const SETTINGS_CSS = `
+.lv-set-page{display:flex;flex-direction:column;gap:16px;max-width:900px;width:100%;margin:0 auto;padding:6px 2px 28px;color:var(--dsw-alias-label-primary,#eef2f8);font-size:13px;line-height:1.55}
+.lv-set-page *{box-sizing:border-box}
+.lv-set-hero{display:flex;align-items:flex-start;gap:14px}
+.lv-set-logo{width:48px;height:48px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex:0 0 auto;background:rgba(91,140,255,.15);border:1px solid rgba(91,140,255,.24)}
+.lv-set-hero-main{min-width:0;flex:1}
+.lv-set-title-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.lv-set-title{margin:0;font-size:21px;font-weight:700;letter-spacing:-.01em}
+.lv-set-version{font-size:11.5px;font-weight:650;padding:2px 8px;border-radius:999px;background:rgba(130,150,195,.13);border:1px solid rgba(130,150,195,.25);color:var(--dsw-alias-label-secondary,#98a4bb);font-variant-numeric:tabular-nums}
+.lv-set-subtitle{margin:4px 0 0;font-size:13px;line-height:1.55;color:var(--dsw-alias-label-secondary,#98a4bb)}
+.lv-set-section{border:1px solid var(--dsw-alias-border-l1,rgba(140,160,200,.22));border-radius:14px;background:var(--dsw-alias-bg-layer-1,#181b22);overflow:hidden}
+.lv-set-section-head{padding:12px 16px;border-bottom:1px solid var(--dsw-alias-border-l1,rgba(140,160,200,.16));font-size:12.5px;font-weight:700;letter-spacing:.04em;color:var(--dsw-alias-label-secondary,#98a4bb);display:flex;align-items:center;justify-content:space-between;gap:10px}
+.lv-set-row{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:12px 16px;border-top:1px solid var(--dsw-alias-border-l1,rgba(140,160,200,.12))}
+.lv-set-section .lv-set-row:first-of-type{border-top:0}
+.lv-set-copy{min-width:0;flex:1}
+.lv-set-label{font-size:13.5px;font-weight:600;line-height:1.4}
+.lv-set-desc{margin-top:2px;font-size:12px;line-height:1.5;color:var(--dsw-alias-label-secondary,#98a4bb)}
+.lv-set-switch{position:relative;flex:0 0 auto;width:42px;height:24px;border-radius:999px;border:1px solid var(--dsw-alias-border-l2,rgba(140,160,200,.34));background:rgba(130,150,195,.2);padding:0;cursor:pointer;transition:background .15s ease,border-color .15s ease}
+.lv-set-switch[data-on="true"]{background:var(--dsw-alias-brand-primary,#5b8cff);border-color:transparent}
+.lv-set-switch:disabled{opacity:.5;cursor:default}
+.lv-set-switch:focus-visible{outline:2px solid var(--dsw-alias-brand-primary,#5b8cff);outline-offset:2px}
+.lv-set-knob{position:absolute;top:2px;left:2px;width:18px;height:18px;border-radius:50%;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.28);transition:transform .15s ease}
+.lv-set-switch[data-on="true"] .lv-set-knob{transform:translateX(18px)}
+.lv-select{appearance:auto;min-width:96px;border-radius:9px;border:1px solid var(--dsw-alias-border-l1,rgba(140,160,200,.28));background:var(--dsw-alias-bg-layer-2,rgba(130,150,195,.08));color:var(--dsw-alias-label-primary,#eef2f8);font:inherit;font-size:13px;padding:6px 8px;cursor:pointer}
+.lv-select:disabled{opacity:.5;cursor:default}
+.lv-select:focus-visible{outline:2px solid var(--dsw-alias-brand-primary,#5b8cff);outline-offset:2px}
+.lv-set-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:2px 0 0}
+.lv-set-btn{appearance:none;border:1px solid var(--dsw-alias-border-l1,rgba(140,160,200,.28));background:var(--dsw-alias-bg-layer-2,rgba(130,150,195,.08));color:var(--dsw-alias-label-primary,#eef2f8);border-radius:10px;padding:8px 14px;font:inherit;font-size:13px;font-weight:600;line-height:1.35;cursor:pointer;transition:background .15s ease,border-color .15s ease}
+.lv-set-btn:hover:not(:disabled){background:rgba(111,157,255,.14);border-color:rgba(111,157,255,.45)}
+.lv-set-btn:disabled{opacity:.5;cursor:default}
+.lv-set-btn.primary{background:var(--dsw-alias-brand-primary,#4f7cff);border-color:transparent;color:#fff}
+.lv-set-btn.primary:hover:not(:disabled){filter:brightness(1.08);background:var(--dsw-alias-brand-primary,#4f7cff)}
+.lv-set-btn:focus-visible{outline:2px solid var(--dsw-alias-brand-primary,#5b8cff);outline-offset:2px}
+.lv-set-msg{font-size:12.5px;color:var(--dsw-alias-label-secondary,#98a4bb)}
+.lv-set-msg.ok{color:var(--dsw-alias-state-success-primary,#3ecf8e)}
+.lv-set-msg.err{color:var(--dsw-alias-state-error-primary,#ff6b6b)}
+.lv-set-note{font-size:12px;color:var(--dsw-alias-label-secondary,#98a4bb);line-height:1.55;padding:10px 16px;background:rgba(130,150,195,.06);border-top:1px solid var(--dsw-alias-border-l1,rgba(140,160,200,.12))}
+.lv-set-update{padding:12px 16px;display:flex;flex-direction:column;gap:8px;border-top:1px solid var(--dsw-alias-border-l1,rgba(140,160,200,.12))}
+.lv-set-update-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.lv-set-update-status{font-size:13px;font-weight:600;line-height:1.45}
+.lv-set-update-status.ok{color:var(--dsw-alias-state-success-primary,#3ecf8e)}
+.lv-set-update-status.warn{color:var(--dsw-alias-state-warn-primary,#ffb454)}
+.lv-set-update-status.err{color:var(--dsw-alias-state-error-primary,#ff6b6b)}
+.lv-set-update-meta{font-size:12px;color:var(--dsw-alias-label-secondary,#98a4bb);line-height:1.55}
+.lv-set-links{display:flex;flex-wrap:wrap;gap:14px;font-size:12.5px}
+.lv-set-link{color:var(--dsw-alias-brand-primary,#6f9dff);text-decoration:none}
+.lv-set-link:hover{text-decoration:underline}
+.lv-set-summary{font-size:12.5px;color:var(--dsw-alias-label-secondary,#98a4bb);padding:2px 0;line-height:1.5}
+.lv-set-loading{padding:28px 16px;text-align:center;color:var(--dsw-alias-label-secondary,#98a4bb);font-size:13px}
+.lv-set-spinner{display:inline-block;width:12px;height:12px;margin-right:6px;border-radius:50%;border:2px solid currentColor;border-right-color:transparent;vertical-align:-2px;animation:lv-spin .8s linear infinite}
+@keyframes lv-spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.lv-set-spinner{animation:none}.lv-set-switch,.lv-set-knob,.lv-set-btn{transition:none}}
+@media (max-width:560px){.lv-set-row{align-items:flex-start;gap:12px}.lv-set-title{font-size:19px}}
+`
+
     /* ------------------------------------------------------------------ */
     /* Small utilities                                                     */
     /* ------------------------------------------------------------------ */
@@ -332,7 +553,11 @@ window.__ModuleLoader__.load({
       const s = Math.abs(step)
       if (!(s > 0)) return 0
       if (s >= 1) return 0
-      return Math.min(4, Math.ceil(-Math.log10(s)))
+      for (let d = 1; d <= 6; d++) {
+        const scaled = s * Math.pow(10, d)
+        if (Math.abs(scaled - Math.round(scaled)) < 1e-8) return d
+      }
+      return 4
     }
     function safeParse(code) {
       if (typeof code !== 'string') return null
@@ -712,6 +937,326 @@ window.__ModuleLoader__.load({
         } catch (e) { /* clipboard denied */ }
       }
       return h('button', { type: 'button', className: 'lv-btn', onClick: copy, 'aria-label': L(t, 'copy') }, done ? L(t, 'copied') : L(t, 'copy'))
+    }
+
+    /* ------------------------------------------------------------------ */
+    /* Settings page + self-check updates                                  */
+    /* ------------------------------------------------------------------ */
+
+    function SettingsLogo() {
+      return h('svg', { width: 30, height: 30, viewBox: '0 0 36 36', 'aria-hidden': true },
+        h('path', { d: 'M18 9.1C14.3 6.7 9.7 6.6 5.4 8.1v19.2c4.3-1.5 8.9-1.4 12.6 1z', fill: '#4567c9' }),
+        h('path', { d: 'M18 9.1c3.7-2.4 8.3-2.5 12.6-1v19.2c-4.3-1.5-8.9-1.4-12.6 1z', fill: '#5b8cff' }),
+        h('path', { d: 'M18 9.1v19.2', fill: 'none', stroke: '#dbe6ff', strokeWidth: 1.5, strokeLinecap: 'round' }),
+        h('path', { d: 'M21.2 21.4c1.9-3.3 3.5-3.7 4.6-2.1 1.2 1.7 2.2-2.4 3.6-4.2', fill: 'none', stroke: '#ffcc66', strokeWidth: 1.8, strokeLinecap: 'round', strokeLinejoin: 'round' }),
+      )
+    }
+
+    function parseVersionParts(v) {
+      const core = String(v || '').trim().replace(/^v/i, '').split('-')[0].split('+')[0]
+      return core.split('.').map((part) => {
+        const n = Number.parseInt(part, 10)
+        return Number.isFinite(n) ? n : 0
+      })
+    }
+    function compareVersions(a, b) {
+      const x = parseVersionParts(a)
+      const y = parseVersionParts(b)
+      for (let i = 0; i < 3; i++) {
+        const d = (x[i] || 0) - (y[i] || 0)
+        if (d !== 0) return d > 0 ? 1 : -1
+      }
+      return 0
+    }
+    async function fetchLatestRelease() {
+      const url = `https://api.github.com/repos/${UPDATE_REPO}/releases/latest`
+      const res = await fetch(url, { headers: { Accept: 'application/vnd.github+json' }, cache: 'no-store' })
+      if (res.status === 404) {
+        return { latest: null, url: `https://github.com/${UPDATE_REPO}/releases`, name: '', body: '', publishedAt: null }
+      }
+      if (!res.ok) throw new Error('GitHub API HTTP ' + res.status)
+      const data = await res.json()
+      return {
+        latest: String(data.tag_name || data.name || '').replace(/^v/i, ''),
+        url: data.html_url || `https://github.com/${UPDATE_REPO}/releases`,
+        name: data.name || data.tag_name || '',
+        body: typeof data.body === 'string' ? data.body : '',
+        publishedAt: data.published_at || null,
+      }
+    }
+
+    function SettingToggle({ label, desc, checked, disabled, onChange }) {
+      return h('div', { className: 'lv-set-row' },
+        h('div', { className: 'lv-set-copy' },
+          h('div', { className: 'lv-set-label' }, label),
+          desc ? h('div', { className: 'lv-set-desc' }, desc) : null,
+        ),
+        h('button', {
+          type: 'button', role: 'switch', className: 'lv-set-switch',
+          'aria-checked': checked === true, 'aria-label': label,
+          'data-on': String(checked === true), disabled: disabled === true,
+          onClick: () => { if (!disabled) onChange(!checked) },
+        }, h('span', { className: 'lv-set-knob' })),
+      )
+    }
+    function SettingSelect({ label, desc, value, options, disabled, onChange }) {
+      return h('div', { className: 'lv-set-row' },
+        h('div', { className: 'lv-set-copy' },
+          h('div', { className: 'lv-set-label' }, label),
+          desc ? h('div', { className: 'lv-set-desc' }, desc) : null,
+        ),
+        h('select', {
+          className: 'lv-select', value: String(value), disabled: disabled === true,
+          'aria-label': label,
+          onChange: (e) => { if (!disabled) onChange(Number(e.target.value)) },
+        }, options.map((opt) => h('option', { key: String(opt.value), value: String(opt.value) }, opt.label))),
+      )
+    }
+
+    function LearningVisualSettings({ view, form: formProp, fallbackForm, t }) {
+      const subscribeFallback = useCallback((cb) => {
+        if (fallbackForm && typeof fallbackForm.subscribe === 'function') return fallbackForm.subscribe(cb)
+        return () => {}
+      }, [fallbackForm])
+      const getFallbackSnapshot = useCallback(() => {
+        if (fallbackForm && typeof fallbackForm.getSnapshot === 'function') return fallbackForm.getSnapshot()
+        return null
+      }, [fallbackForm])
+      const fallbackSnap = useSyncExternalStore(subscribeFallback, getFallbackSnapshot, getFallbackSnapshot)
+      const propState = formProp && formProp.state ? formProp.state : null
+      const state = fallbackSnap && (!propState || (Number(fallbackSnap.revision) || 0) >= (Number(propState.revision) || 0))
+        ? fallbackSnap
+        : propState
+      const status = state && state.status ? state.status : (state ? 'ready' : 'loading')
+      const writable = state ? state.writable !== false : false
+      const saved = normalizeSettings(state && state.value)
+      const savedJson = JSON.stringify(saved)
+
+      const [draft, setDraft] = useState(saved)
+      const [dirty, setDirty] = useState(false)
+      const dirtyRef = useRef(false)
+      const [saving, setSaving] = useState(false)
+      const [message, setMessage] = useState(null)
+      const [updateState, setUpdateState] = useState({ status: 'idle' })
+
+      useEffect(() => {
+        if (dirtyRef.current) return
+        setDraft(saved)
+      }, [savedJson])
+
+      const markDirty = (value) => {
+        dirtyRef.current = value
+        setDirty(value)
+      }
+      const patch = (key, value) => {
+        setDraft((prev) => normalizeSettings(Object.assign({}, prev, { [key]: value })))
+        markDirty(true)
+        setMessage(null)
+      }
+      const busy = saving || !writable
+      const mutate = formProp && typeof formProp.mutate === 'function'
+        ? formProp.mutate.bind(formProp)
+        : (fallbackForm && typeof fallbackForm.mutate === 'function' ? fallbackForm.mutate.bind(fallbackForm) : null)
+
+      const checkUpdate = useCallback(async () => {
+        setUpdateState({ status: 'checking' })
+        try {
+          const release = await fetchLatestRelease()
+          const newer = release.latest ? compareVersions(release.latest, PLUGIN_VERSION) > 0 : false
+          setUpdateState({ status: 'done', ...release, newer, checkedAt: new Date().toISOString() })
+        } catch (err) {
+          setUpdateState({
+            status: 'error',
+            message: String(err && err.message ? err.message : err),
+            checkedAt: new Date().toISOString(),
+          })
+        }
+      }, [])
+
+      useEffect(() => {
+        if (view === 'page' && status === 'ready' && draft.autoCheckUpdates && updateState.status === 'idle') {
+          checkUpdate()
+        }
+      }, [view, status, draft.autoCheckUpdates, updateState.status, checkUpdate])
+
+      const save = async () => {
+        if (!mutate || busy) return
+        const ops = []
+        for (const key of SETTING_KEYS) {
+          if (draft[key] !== saved[key]) ops.push({ op: 'set', path: [key], value: draft[key] })
+        }
+        if (!ops.length) {
+          markDirty(false)
+          setMessage({ kind: 'ok', text: L(t, 'settings.saved') })
+          return
+        }
+        setSaving(true)
+        setMessage(null)
+        try {
+          const ok = await mutate(ops, state ? state.revision : undefined)
+          if (ok) {
+            markDirty(false)
+            setMessage({ kind: 'ok', text: L(t, 'settings.saved') })
+          } else {
+            setMessage({ kind: 'err', text: L(t, 'settings.rejected') })
+          }
+        } catch (err) {
+          setMessage({ kind: 'err', text: L(t, 'settings.saveFailed') + String(err && err.message ? err.message : err) })
+        } finally {
+          setSaving(false)
+        }
+      }
+
+      const resetDefaults = async () => {
+        if (!mutate || busy) return
+        setSaving(true)
+        setMessage(null)
+        try {
+          const ops = SETTING_KEYS.map((key) => ({ op: 'unset', path: [key] }))
+          const ok = await mutate(ops, state ? state.revision : undefined)
+          if (ok) {
+            setDraft(normalizeSettings({}))
+            markDirty(false)
+            setMessage({ kind: 'ok', text: L(t, 'settings.saved') })
+          } else {
+            setMessage({ kind: 'err', text: L(t, 'settings.rejected') })
+          }
+        } catch (err) {
+          setMessage({ kind: 'err', text: L(t, 'settings.saveFailed') + String(err && err.message ? err.message : err) })
+        } finally {
+          setSaving(false)
+        }
+      }
+
+      if (view === 'summary') {
+        return h('div', { className: 'lv-set-summary' }, h('style', null, SETTINGS_CSS), L(t, 'settings.summary'))
+      }
+
+      const hero = h('div', { className: 'lv-set-hero' },
+        h('div', { className: 'lv-set-logo' }, h(SettingsLogo)),
+        h('div', { className: 'lv-set-hero-main' },
+          h('div', { className: 'lv-set-title-row' },
+            h('h2', { className: 'lv-set-title' }, L(t, 'settings.title')),
+            h('span', { className: 'lv-set-version' }, 'v' + PLUGIN_VERSION),
+          ),
+          h('p', { className: 'lv-set-subtitle' }, L(t, 'settings.subtitle')),
+        ),
+      )
+
+      if (status === 'loading') {
+        return h('div', { className: 'lv-set-page' },
+          h('style', null, SETTINGS_CSS),
+          hero,
+          h('div', { className: 'lv-set-section' }, h('div', { className: 'lv-set-loading' }, h('span', { className: 'lv-set-spinner' }), L(t, 'settings.loading'))),
+        )
+      }
+      if (!state || status === 'unavailable' || !mutate) {
+        return h('div', { className: 'lv-set-page' },
+          h('style', null, SETTINGS_CSS),
+          hero,
+          h('div', { className: 'lv-set-section' }, h('div', { className: 'lv-set-loading' }, L(t, 'settings.unavailable'))),
+        )
+      }
+
+      const updateStatus = (() => {
+        const st = updateState
+        if (st.status === 'checking') {
+          return h('div', { className: 'lv-set-update-status' }, h('span', { className: 'lv-set-spinner' }), L(t, 'settings.checking'))
+        }
+        if (st.status === 'done') {
+          if (!st.latest) return h('div', { className: 'lv-set-update-status warn' }, L(t, 'settings.noRelease'))
+          if (st.newer) return h('div', { className: 'lv-set-update-status warn' }, L(t, 'settings.updateAvailable') + ' · v' + st.latest)
+          return h('div', { className: 'lv-set-update-status ok' }, L(t, 'settings.latest'))
+        }
+        if (st.status === 'error') {
+          return h('div', { className: 'lv-set-update-status err' }, L(t, 'settings.checkFailed') + st.message)
+        }
+        return h('div', { className: 'lv-set-update-status' }, L(t, 'settings.currentVersion') + ' v' + PLUGIN_VERSION)
+      })()
+
+      const releaseLink = updateState.status === 'done' && updateState.latest
+        ? (updateState.newer ? updateState.url : updateState.url)
+        : `https://github.com/${UPDATE_REPO}/releases`
+      const updateMetaParts = []
+      if (updateState.status === 'done' && updateState.latest) updateMetaParts.push(L(t, 'settings.latestVersion') + ' v' + updateState.latest)
+      if (updateState.checkedAt) updateMetaParts.push(L(t, 'settings.checkedAt') + new Date(updateState.checkedAt).toLocaleTimeString())
+
+      return h('div', { className: 'lv-set-page' },
+        h('style', null, SETTINGS_CSS),
+        hero,
+        writable ? null : h('div', { className: 'lv-set-section' }, h('div', { className: 'lv-set-note', style: { borderTop: 0 } }, L(t, 'settings.readonly'))),
+        h('section', { className: 'lv-set-section' },
+          h('div', { className: 'lv-set-section-head' },
+            h('span', null, L(t, 'settings.section.output')),
+            h('span', { className: 'lv-set-version' }, 'v' + PLUGIN_VERSION),
+          ),
+          h(SettingToggle, {
+            label: L(t, 'settings.promptEnabled.label'), desc: L(t, 'settings.promptEnabled.desc'),
+            checked: draft.promptEnabled, disabled: busy, onChange: (v) => patch('promptEnabled', v),
+          }),
+          h(SettingToggle, {
+            label: L(t, 'settings.renderInteractive.label'), desc: L(t, 'settings.renderInteractive.desc'),
+            checked: draft.renderInteractive, disabled: busy, onChange: (v) => patch('renderInteractive', v),
+          }),
+          h(SettingToggle, {
+            label: L(t, 'settings.renderSchematic.label'), desc: L(t, 'settings.renderSchematic.desc'),
+            checked: draft.renderSchematic, disabled: busy, onChange: (v) => patch('renderSchematic', v),
+          }),
+          h(SettingToggle, {
+            label: L(t, 'settings.renderKeybox.label'), desc: L(t, 'settings.renderKeybox.desc'),
+            checked: draft.renderKeybox, disabled: busy, onChange: (v) => patch('renderKeybox', v),
+          }),
+        ),
+        h('section', { className: 'lv-set-section' },
+          h('div', { className: 'lv-set-section-head' }, L(t, 'settings.section.prompt')),
+          h(SettingSelect, {
+            label: L(t, 'settings.maxVisuals.label'), desc: L(t, 'settings.maxVisuals.desc'),
+            value: draft.maxVisuals, disabled: busy,
+            options: [1, 2, 3, 4].map((n) => ({ value: n, label: String(n) })),
+            onChange: (v) => patch('maxVisuals', v),
+          }),
+          h(SettingSelect, {
+            label: L(t, 'settings.maxKeyboxes.label'), desc: L(t, 'settings.maxKeyboxes.desc'),
+            value: draft.maxKeyboxes, disabled: busy,
+            options: [1, 2, 3, 4, 5, 6].map((n) => ({ value: n, label: String(n) })),
+            onChange: (v) => patch('maxKeyboxes', v),
+          }),
+          h(SettingToggle, {
+            label: L(t, 'settings.preferSchematic.label'), desc: L(t, 'settings.preferSchematic.desc'),
+            checked: draft.preferSchematic, disabled: busy, onChange: (v) => patch('preferSchematic', v),
+          }),
+        ),
+        h('section', { className: 'lv-set-section' },
+          h('div', { className: 'lv-set-section-head' }, L(t, 'settings.section.update')),
+          h(SettingToggle, {
+            label: L(t, 'settings.autoCheck.label'), desc: L(t, 'settings.autoCheck.desc'),
+            checked: draft.autoCheckUpdates, disabled: busy, onChange: (v) => patch('autoCheckUpdates', v),
+          }),
+          h('div', { className: 'lv-set-update' },
+            h('div', { className: 'lv-set-update-row' },
+              updateStatus,
+              h('button', {
+                type: 'button', className: 'lv-set-btn',
+                disabled: updateState.status === 'checking',
+                onClick: checkUpdate,
+              }, updateState.status === 'checking' ? L(t, 'settings.checking') : L(t, 'settings.checkUpdate')),
+            ),
+            updateMetaParts.length ? h('div', { className: 'lv-set-update-meta' }, updateMetaParts.join(' · ')) : null,
+            h('div', { className: 'lv-set-links' },
+              h('a', { className: 'lv-set-link', href: releaseLink, target: '_blank', rel: 'noopener noreferrer' }, L(t, 'settings.releasePage')),
+              h('a', { className: 'lv-set-link', href: `https://github.com/${UPDATE_REPO}`, target: '_blank', rel: 'noopener noreferrer' }, L(t, 'settings.githubRepo')),
+            ),
+          ),
+        ),
+        h('div', { className: 'lv-set-actions' },
+          h('button', { type: 'button', className: 'lv-set-btn primary', disabled: busy || !dirty, onClick: save },
+            saving ? L(t, 'settings.saving') : L(t, 'settings.save')),
+          h('button', { type: 'button', className: 'lv-set-btn', disabled: busy, onClick: resetDefaults },
+            L(t, 'settings.reset')),
+          message ? h('span', { className: 'lv-set-msg ' + (message.kind || '') }, message.text) : (dirty ? h('span', { className: 'lv-set-msg' }, L(t, 'settings.dirty')) : null),
+        ),
+        h('div', { className: 'lv-set-note', style: { border: '1px solid var(--dsw-alias-border-l1,rgba(140,160,200,.16))', borderRadius: 12 } }, L(t, 'settings.footnote')),
+      )
     }
 
     /* ------------------------------------------------------------------ */
@@ -2141,6 +2686,7 @@ window.__ModuleLoader__.load({
 
     function VisualFenceLayer(props) {
       const { code, streaming, children, t, lang } = props
+      const cfg = useConfigSettings()
       const spec = useMemo(() => {
         if (streaming) return null
         const parsed = safeParse(code)
@@ -2157,12 +2703,16 @@ window.__ModuleLoader__.load({
       if (!Comp) {
         return h(ParseErrorCard, { code, t, message: L(t, 'error.unknownType') + String(spec.type == null ? L(t, 'figure.missing') : spec.type) })
       }
+      const allowed = spec.type === 'schematic' ? cfg.renderSchematic : cfg.renderInteractive
+      if (!allowed) return children
       return h(VisualBoundary, { t }, h(Comp, { spec, t }))
     }
     function KeyBoxFenceLayer(props) {
       const { code, streaming, children, t } = props
+      const cfg = useConfigSettings()
       const raw = useMemo(() => (streaming ? '' : code), [code, streaming])
       if (streaming) return children
+      if (!cfg.renderKeybox) return children
       return h(VisualBoundary, { t }, h(KeyBoxView, { raw, t }))
     }
 
@@ -2174,6 +2724,25 @@ window.__ModuleLoader__.load({
           const d2 = ctx.locale.register(NS, 'en', DICTS.en)
           return () => { d1(); d2() }
         }, 'learning-visuals: locale dictionaries')
+        if (typeof ctx.inject === 'function') {
+          ctx.inject(['configForms'], (scope) => {
+            const forms = (scope && typeof scope.get === 'function' ? scope.get('configForms') : null)
+              || (scope && scope.configForms ? scope.configForms : null)
+            if (!forms || typeof forms.get !== 'function') return
+            const form = forms.get(ROW_ID)
+            if (!form) return
+            attachConfigForm(form)
+            if (typeof scope.effect === 'function') {
+              scope.effect(() => () => {
+                if (configState.unsubscribe) {
+                  try { configState.unsubscribe() } catch (e) { /* ignore */ }
+                  configState.unsubscribe = null
+                }
+                if (configState.form === form) configState.form = null
+              }, 'learning-visuals: config form')
+            }
+          })
+        }
         ctx.slots.inject('conversation.chat.markdown.fence', () => ctx.slots.register({
           name: 'conversation.chat.markdown.fence',
           key: 'visual',
@@ -2195,6 +2764,17 @@ window.__ModuleLoader__.load({
           order: 5,
           locale: NS,
         }, VisualFenceLayer))
+        const SettingsSurface = (props) => h(LearningVisualSettings, Object.assign({}, props, { fallbackForm: configState.form }))
+        ctx.slots.inject('plugins.row.config', () => ctx.slots.register({
+          name: 'plugins.row.config',
+          key: ROW_CONFIG_KEY,
+          locale: NS,
+        }, SettingsSurface))
+        ctx.slots.inject('plugins.bundle.config', () => ctx.slots.register({
+          name: 'plugins.bundle.config',
+          key: PACKAGE_NAME,
+          locale: NS,
+        }, SettingsSurface))
       },
     }
   },

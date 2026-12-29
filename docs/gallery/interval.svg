@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 232" role="img" aria-label="95% 置信区间 · 区间宽度 = 8% · ME = 4%" preserveAspectRatio="xMidYMid meet" width="760" height="232" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', system-ui, sans-serif">
+<rect x="0" y="0" width="760" height="232" fill="#0b0f17"/>
+<title>95% 置信区间（18% ± 4%）</title>
+<text x="380" y="38" fill="#6f9dff" font-size="24" text-anchor="middle" font-weight="700" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">区间宽度 = 8%</text>
+<text x="300.5" y="78" fill="#e6ecfa" font-size="16" text-anchor="middle" font-weight="600" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">ME = 4%</text>
+<text x="459.5" y="78" fill="#e6ecfa" font-size="16" text-anchor="middle" font-weight="600" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">ME = 4%</text>
+<line x1="62" y1="160" x2="698" y2="160" stroke="#5c6880" stroke-width="1.5"/>
+<line x1="221" y1="78" x2="221" y2="172" stroke="#5b8cff" stroke-width="1.8" stroke-dasharray="4 4"/>
+<line x1="380" y1="78" x2="380" y2="172" stroke="#5b8cff" stroke-width="1.8" stroke-dasharray="4 4"/>
+<line x1="539" y1="78" x2="539" y2="172" stroke="#5b8cff" stroke-width="1.8" stroke-dasharray="4 4"/>
+<rect x="221" y="92" width="318" height="12" rx="6" fill="#5b8cff"/>
+<circle cx="380" cy="98" r="11" fill="#6f9dff" stroke="#a9c1ff" stroke-width="2"/>
+<text x="221" y="202" fill="#eef3ff" font-size="18" text-anchor="middle" font-weight="600" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">14%</text>
+<text x="380" y="202" fill="#eef3ff" font-size="18" text-anchor="middle" font-weight="600" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">18%</text>
+<text x="539" y="202" fill="#eef3ff" font-size="18" text-anchor="middle" font-weight="600" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">22%</text>
+</svg>

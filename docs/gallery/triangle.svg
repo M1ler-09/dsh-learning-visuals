@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 430" role="img" aria-label="勾股定理 · a = 8, b = 6, c = 10" preserveAspectRatio="xMidYMid meet" width="620" height="430" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', system-ui, sans-serif">
+<rect x="0" y="0" width="620" height="430" fill="#0b0f17"/>
+<title>直角三角形与勾股定理（6-8-10）</title>
+<polygon points="100,360 460,360 460,90" fill="rgba(91,140,255,.10)" stroke="#dfe6f5" stroke-width="2.6" stroke-linejoin="round"/>
+<path d="M 444 360 L 444 344 L 460 344" fill="none" stroke="#93a0b9" stroke-width="1.8"/>
+<path d="M 148 360 A 48 48 0 0 0 138.40 331.20" fill="none" stroke="#ffb454" stroke-width="2.2"/>
+<text x="170.20256405573804" y="336.59914531475397" fill="#ffb454" font-size="15" text-anchor="start" font-weight="600" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">θ = 36.9°</text>
+<text x="280" y="384" fill="#eef3ff" font-size="16" text-anchor="middle" font-weight="600" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">a = 8</text>
+<text x="476" y="225" fill="#eef3ff" font-size="16" text-anchor="start" font-weight="600" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">b = 6</text>
+<text x="268" y="211" fill="#8fb1ff" font-size="16" text-anchor="end" font-weight="600" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">c = 10</text>
+</svg>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 444" role="img" aria-label="带电圆柱的高斯定理 · 通量与结果" preserveAspectRatio="xMidYMid meet" width="760" height="444" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', system-ui, sans-serif">
+<rect x="0" y="0" width="760" height="444" fill="#0b0f17"/>
+<title>带电圆柱的高斯定理（第 4 步：通量与结果）</title>
+<line x1="82" y1="200" x2="678" y2="200" stroke="#8894ab" stroke-width="1.5" stroke-dasharray="7 7" opacity="0.75"/>
+<text x="220" y="162" fill="#5b8cff" font-size="19" text-anchor="middle" font-weight="600" opacity="0.75" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">+</text>
+<text x="300" y="162" fill="#5b8cff" font-size="19" text-anchor="middle" font-weight="600" opacity="0.75" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">+</text>
+<text x="380" y="162" fill="#5b8cff" font-size="19" text-anchor="middle" font-weight="600" opacity="0.75" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">+</text>
+<text x="460" y="162" fill="#5b8cff" font-size="19" text-anchor="middle" font-weight="600" opacity="0.75" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">+</text>
+<text x="540" y="162" fill="#5b8cff" font-size="19" text-anchor="middle" font-weight="600" opacity="0.75" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">+</text>
+<text x="220" y="238" fill="#5b8cff" font-size="19" text-anchor="middle" font-weight="600" opacity="0.75" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">+</text>
+<text x="300" y="238" fill="#5b8cff" font-size="19" text-anchor="middle" font-weight="600" opacity="0.75" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">+</text>
+<text x="380" y="238" fill="#5b8cff" font-size="19" text-anchor="middle" font-weight="600" opacity="0.75" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">+</text>
+<text x="460" y="238" fill="#5b8cff" font-size="19" text-anchor="middle" font-weight="600" opacity="0.75" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">+</text>
+<text x="540" y="238" fill="#5b8cff" font-size="19" text-anchor="middle" font-weight="600" opacity="0.75" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">+</text>
+<g>
+<rect x="150" y="126" width="460" height="148" fill="rgba(120,145,200,.06)"/>
+<ellipse cx="150" cy="200" rx="32" ry="74" fill="rgba(120,145,200,.06)" stroke="#c8d0dd" stroke-width="2.2"/>
+<ellipse cx="610" cy="200" rx="32" ry="74" fill="rgba(120,145,200,.06)" stroke="#c8d0dd" stroke-width="2.2"/>
+<line x1="150" y1="126" x2="610" y2="126" stroke="#c8d0dd" stroke-width="2.2"/>
+<line x1="150" y1="274" x2="610" y2="274" stroke="#c8d0dd" stroke-width="2.2"/>
+</g>
+<line x1="150" y1="200" x2="150" y2="126" stroke="#eef2fa" stroke-width="2"/>
+<text x="180" y="156" fill="#eef2fa" font-size="19" text-anchor="middle" font-weight="600" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">R</text>
+<g>
+<rect x="230" y="155.6" width="300" height="88.8" fill="rgba(70,110,255,.17)" stroke="none"/>
+<ellipse cx="230" cy="200" rx="19.2" ry="44.4" fill="rgba(70,110,255,.10)" stroke="#5b8cff" stroke-width="2.2" stroke-dasharray="7 5"/>
+<ellipse cx="530" cy="200" rx="19.2" ry="44.4" fill="rgba(70,110,255,.10)" stroke="#5b8cff" stroke-width="2.2" stroke-dasharray="7 5"/>
+<line x1="230" y1="155.6" x2="530" y2="155.6" stroke="#5b8cff" stroke-width="2.2" stroke-dasharray="7 5"/>
+<line x1="230" y1="244.4" x2="530" y2="244.4" stroke="#5b8cff" stroke-width="2.2" stroke-dasharray="7 5"/>
+<text x="380" y="218.648" fill="#8fb1ff" font-size="16" text-anchor="middle" font-weight="600" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">高斯面</text>
+</g>
+<g>
+<g opacity="1">
+<line x1="362" y1="155.6" x2="362" y2="90.6" stroke="#3ecf8e" stroke-width="3.4" stroke-linecap="round"/>
+<polygon points="362,79.6 367.28,90.6 356.72,90.6" fill="#3ecf8e"/>
+</g>
+<g opacity="1">
+<line x1="398" y1="155.6" x2="398" y2="90.6" stroke="#ff9f5a" stroke-width="3.4" stroke-linecap="round"/>
+<polygon points="398,79.6 403.28,90.6 392.72,90.6" fill="#ff9f5a"/>
+</g>
+<text x="344" y="67.6" fill="#3ecf8e" font-size="15" text-anchor="end" font-weight="600" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">E</text>
+<text x="414" y="67.6" fill="#ff9f5a" font-size="15" text-anchor="start" font-weight="600" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">dA</text>
+<g opacity="1">
+<line x1="530" y1="200" x2="605" y2="200" stroke="#ff9f5a" stroke-width="3.4" stroke-linecap="round"/>
+<polygon points="616,200 605,205.28 605,194.72" fill="#ff9f5a"/>
+</g>
+<g opacity="1">
+<line x1="530" y1="200" x2="530" y2="135" stroke="#3ecf8e" stroke-width="3.4" stroke-linecap="round"/>
+<polygon points="530,124 535.28,135 524.72,135" fill="#3ecf8e"/>
+</g>
+<path d="M 530 182 L 548 182 L 548 200" fill="none" stroke="#eef3ff" stroke-width="1.8"/>
+<text x="560" y="164" fill="#eef3ff" font-size="14" text-anchor="start" font-weight="600" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">90°</text>
+<text x="626" y="200" fill="#ff9f5a" font-size="15" text-anchor="start" font-weight="600" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">dA</text>
+<text x="514" y="112" fill="#3ecf8e" font-size="15" text-anchor="end" font-weight="600" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">E</text>
+<text x="380" y="404" fill="#eef3ff" font-size="20" text-anchor="middle" font-weight="600" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">∮ E·dA = E(2πrL)</text>
+</g>
+<text x="380" y="430" fill="#eef3ff" font-size="20" text-anchor="middle" font-weight="600" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">ρ(r) = k r</text>
+</svg>

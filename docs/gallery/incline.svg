@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 450" role="img" aria-label="斜面上的滚动圆柱 · θ = 30° · mg = 11.8 N" preserveAspectRatio="xMidYMid meet" width="760" height="450" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', system-ui, sans-serif">
+<rect x="0" y="0" width="760" height="450" fill="#0b0f17"/>
+<title>斜面上的滚动圆柱受力分析</title>
+<polygon points="100,380 580,380 580,102.87187078897966" fill="rgba(150,170,210,.10)" stroke="#d5dcea" stroke-width="2.4" stroke-linejoin="round"/>
+<line x1="60" y1="380" x2="618" y2="380" stroke="#8591a8" stroke-width="1.6"/>
+<path d="M 160 380 A 60 60 0 0 0 151.96 350.00" fill="none" stroke="#ffb454" stroke-width="2.2"/>
+<text x="183.06962106085987" y="357.7415621211832" fill="#ffb454" font-size="16" text-anchor="start" font-weight="600" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">θ = 30°</text>
+<circle cx="336.2" cy="190.51364165196486" r="46" fill="#111723" stroke="#eef2fa" stroke-width="4.2"/>
+<circle cx="336.2" cy="190.51364165196486" r="31.28" fill="none" stroke="#5c6577" stroke-width="2"/>
+<line x1="336.2" y1="190.51364165196486" x2="360.1242636182588" y2="210.66477090875983" stroke="#6b7588" stroke-width="2"/>
+<circle cx="336.2" cy="190.51364165196486" r="4" fill="#ffffff"/>
+<g opacity="1">
+<line x1="336.2" y1="190.51364165196486" x2="336.2" y2="261.83364165196485" stroke="#e5484d" stroke-width="4" stroke-linecap="round"/>
+<polygon points="336.2,272.83364165196485 330.92,261.83364165196485 341.47999999999996,261.83364165196485" fill="#e5484d"/>
+</g>
+<text x="352.2" y="262.83364165196485" fill="#e5484d" font-size="17" text-anchor="start" font-weight="600" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">mg</text>
+<g opacity="1">
+<line x1="336.2" y1="190.51364165196486" x2="306.0543943802325" y2="138.29992109359367" stroke="#5b8cff" stroke-width="4" stroke-linecap="round"/>
+<polygon points="300.5543943802325,128.77364165196485 310.62700851221433,135.65992109359368 301.4817802482507,140.93992109359365" fill="#5b8cff"/>
+</g>
+<text x="290.5543943802325" y="111.45313357627607" fill="#6f9dff" font-size="17" text-anchor="middle" font-weight="600" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">N</text>
+<g opacity="1">
+<line x1="359.2" y1="230.35081022604905" x2="346.2512540378444" y2="237.82677219296767" stroke="#e5484d" stroke-width="4" stroke-linecap="round"/>
+<polygon points="337.591,242.82677219296767 343.8512540378444,233.66985025480236 348.65125403784435,241.98369413113298" fill="#e5484d"/>
+</g>
+<text x="324.2704919243112" y="260.82677219296767" fill="#e5484d" font-size="16" text-anchor="end" font-weight="600" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">fₖ</text>
+<g opacity="1">
+<line x1="346.3627438601968" y1="102.3160303621344" x2="420.84092858565856" y2="59.316030362134406" stroke="#3ecf8e" stroke-width="4" stroke-linecap="round"/>
+<polygon points="431.2332334310718,53.316030362134406 423.72092858565856,64.30433668793277 417.96092858565856,54.327724036336036" fill="#3ecf8e"/>
+</g>
+<text x="439.2332334310718" y="37.316030362134406" fill="#3ecf8e" font-size="17" text-anchor="start" font-weight="600" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">v</text>
+<path d="M 279.04 157.51 A 66 66 0 0 1 369.20 133.36" fill="none" stroke="#9b6dff" stroke-width="3" stroke-linecap="round"/>
+<polygon points="377.86,138.36 362.20,135.36 374.20,127.36" fill="#9b6dff"/>
+<text x="311.87100976036305" y="99.71661398079245" fill="#b090ff" font-size="18" text-anchor="middle" font-weight="600" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">α</text>
+</svg>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 724" role="img" aria-label="带电圆柱的高斯面（r &lt; R）" preserveAspectRatio="xMidYMid meet" width="900" height="724" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', system-ui, sans-serif">
+<rect x="0" y="0" width="900" height="724" fill="#0b0f17"/>
+<title>带电圆柱的高斯面（r &lt; R）</title>
+<rect x="210" y="135" width="480" height="330" rx="0" fill="rgba(160,175,200,.04)" stroke="none" stroke-width="2" opacity="1"/>
+<ellipse cx="210" cy="300" rx="58" ry="165" fill="none" stroke="#eef2fa" stroke-width="4" opacity="1"/>
+<ellipse cx="690" cy="300" rx="58" ry="165" fill="none" stroke="#eef2fa" stroke-width="4" opacity="1"/>
+<line x1="210" y1="135" x2="690" y2="135" stroke="#eef2fa" stroke-width="4" stroke-linecap="round" opacity="1"/>
+<line x1="210" y1="465" x2="690" y2="465" stroke="#eef2fa" stroke-width="4" stroke-linecap="round" opacity="1"/>
+<line x1="210" y1="300" x2="210" y2="135" stroke="#eef2fa" stroke-width="4" stroke-linecap="round" opacity="1"/>
+<text x="234" y="196" fill="#eef2fa" font-size="34" text-anchor="start" font-weight="500" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">R</text>
+<line x1="92" y1="300" x2="822" y2="300" stroke="#c9d2e3" stroke-width="2" stroke-dasharray="10 10" stroke-linecap="round" opacity="0.65"/>
+<rect x="310" y="188" width="300" height="224" rx="0" fill="rgba(80,110,255,.17)" stroke="none" stroke-width="2" opacity="1"/>
+<ellipse cx="310" cy="300" rx="40" ry="112" fill="rgba(80,110,255,.10)" stroke="#5b8cff" stroke-width="4" stroke-dasharray="12 9" opacity="1"/>
+<ellipse cx="610" cy="300" rx="40" ry="112" fill="rgba(80,110,255,.10)" stroke="#5b8cff" stroke-width="4" stroke-dasharray="12 9" opacity="1"/>
+<line x1="310" y1="188" x2="610" y2="188" stroke="#5b8cff" stroke-width="4" stroke-dasharray="12 9" stroke-linecap="round" opacity="1"/>
+<line x1="310" y1="412" x2="610" y2="412" stroke="#5b8cff" stroke-width="4" stroke-dasharray="12 9" stroke-linecap="round" opacity="1"/>
+<line x1="610" y1="300" x2="610" y2="188" stroke="#5b8cff" stroke-width="4" stroke-linecap="round" opacity="1"/>
+<text x="630" y="236" fill="#5b8cff" font-size="30" text-anchor="start" font-weight="500" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">r</text>
+<g opacity="1">
+<line x1="340" y1="188" x2="340" y2="100" stroke="#3ecf8e" stroke-width="5" stroke-linecap="round"/>
+<polygon points="340,82 348.64,100 331.36,100" fill="#3ecf8e"/>
+</g>
+<g opacity="1">
+<line x1="460" y1="188" x2="460" y2="100" stroke="#3ecf8e" stroke-width="5" stroke-linecap="round"/>
+<polygon points="460,82 468.64,100 451.36,100" fill="#3ecf8e"/>
+</g>
+<g opacity="1">
+<line x1="580" y1="188" x2="580" y2="100" stroke="#3ecf8e" stroke-width="5" stroke-linecap="round"/>
+<polygon points="580,82 588.64,100 571.36,100" fill="#3ecf8e"/>
+</g>
+<g opacity="1">
+<line x1="340" y1="412" x2="340" y2="500" stroke="#3ecf8e" stroke-width="5" stroke-linecap="round"/>
+<polygon points="340,518 331.36,500 348.64,500" fill="#3ecf8e"/>
+</g>
+<g opacity="1">
+<line x1="460" y1="412" x2="460" y2="500" stroke="#3ecf8e" stroke-width="5" stroke-linecap="round"/>
+<polygon points="460,518 451.36,500 468.64,500" fill="#3ecf8e"/>
+</g>
+<g opacity="1">
+<line x1="580" y1="412" x2="580" y2="500" stroke="#3ecf8e" stroke-width="5" stroke-linecap="round"/>
+<polygon points="580,518 571.36,500 588.64,500" fill="#3ecf8e"/>
+</g>
+<text x="620" y="94" fill="#3ecf8e" font-size="34" text-anchor="start" font-weight="500" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">E</text>
+<line x1="310" y1="558" x2="610" y2="558" stroke="#eef2fa" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<line x1="310" y1="548" x2="310" y2="568" stroke="#eef2fa" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<line x1="610" y1="548" x2="610" y2="568" stroke="#eef2fa" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<text x="460" y="586" fill="#eef2fa" font-size="30" text-anchor="middle" font-weight="500" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">L</text>
+<line x1="80" y1="618" x2="820" y2="618" stroke="rgba(140,160,200,.22)" stroke-width="1.5" stroke-linecap="round" opacity="1"/>
+<circle cx="90" cy="650" r="6" fill="#eef2fa" stroke="none" stroke-width="2" opacity="1"/>
+<text x="108" y="650" fill="#c9d2e3" font-size="19" text-anchor="start" font-weight="500" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">带电圆柱</text>
+<circle cx="250" cy="650" r="6" fill="#5b8cff" stroke="none" stroke-width="2" opacity="1"/>
+<text x="268" y="650" fill="#c9d2e3" font-size="19" text-anchor="start" font-weight="500" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">高斯面</text>
+<circle cx="398" cy="650" r="6" fill="#3ecf8e" stroke="none" stroke-width="2" opacity="1"/>
+<text x="416" y="650" fill="#c9d2e3" font-size="19" text-anchor="start" font-weight="500" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">电场（正电荷）</text>
+<text x="88" y="692" fill="#98a4bb" font-size="19" text-anchor="start" font-weight="500" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">高斯面取在圆柱内部（r &lt; R）时，只有侧面有电通量。</text>
+</svg>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 636" role="img" aria-label="小车沿 37° 斜面下滑的受力示意图" preserveAspectRatio="xMidYMid meet" width="900" height="636" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', system-ui, sans-serif">
+<rect x="0" y="0" width="900" height="636" fill="#0b0f17"/>
+<title>小车沿 37° 斜面下滑的受力示意图</title>
+<line x1="50" y1="470" x2="850" y2="470" stroke="#8c96aa" stroke-width="2.5" stroke-linecap="round" opacity="0.8"/>
+<polygon points="110,470 590,470 590,108" fill="rgba(160,175,200,.07)" stroke="#eef2fa" stroke-width="4" stroke-linejoin="round" opacity="1"/>
+<path d="M 196.00 470.00 A 86 86 0 0 0 178.68 418.24" fill="none" stroke="#ff9f5a" stroke-width="3" stroke-linecap="round" opacity="1"/>
+<text x="226" y="428" fill="#ff9f5a" font-size="26" text-anchor="start" font-weight="600" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">θ = 37°</text>
+<polygon points="354,286 442,220 409,176 321,242" fill="rgba(91,140,255,.16)" stroke="#eef2fa" stroke-width="4" stroke-linejoin="round" opacity="1"/>
+<circle cx="420" cy="224" r="9" fill="#0b0f17" stroke="#eef2fa" stroke-width="3" opacity="1"/>
+<circle cx="364" cy="266" r="9" fill="#0b0f17" stroke="#eef2fa" stroke-width="3" opacity="1"/>
+<circle cx="381.5" cy="231" r="5" fill="#eef2fa" stroke="none" stroke-width="2" opacity="1"/>
+<g opacity="1">
+<line x1="381.5" y1="231" x2="381.5" y2="335" stroke="#e5484d" stroke-width="5" stroke-linecap="round"/>
+<polygon points="381.5,351 373.82,335 389.18,335" fill="#e5484d"/>
+</g>
+<text x="400" y="338" fill="#e5484d" font-size="28" text-anchor="start" font-weight="600" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">mg</text>
+<g opacity="1">
+<line x1="381.5" y1="231" x2="333.573340349965" y2="166.81995142517053" stroke="#5b8cff" stroke-width="5" stroke-linecap="round"/>
+<polygon points="324,154 339.72691703404683,162.22474805718733 327.4197636658832,171.41515479315373" fill="#5b8cff"/>
+</g>
+<text x="312" y="144" fill="#5b8cff" font-size="28" text-anchor="end" font-weight="600" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">N</text>
+<g opacity="1">
+<line x1="381.5" y1="231" x2="419.7864224473589" y2="202.3818660494489" stroke="#ff9f5a" stroke-width="5" stroke-linecap="round"/>
+<polygon points="431,194 423.8097181510944,207.7643832747166 415.76312674362345,196.99934882418117" fill="#ff9f5a"/>
+</g>
+<text x="444" y="186" fill="#ff9f5a" font-size="28" text-anchor="start" font-weight="600" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">f_k</text>
+<g opacity="1">
+<line x1="540" y1="110" x2="474.8393974551381" y2="158.45275573848704" stroke="#3ecf8e" stroke-width="5" stroke-linecap="round"/>
+<polygon points="462,168 470.2567202096119,152.28984496002073 479.4220747006643,164.61566651695335" fill="#3ecf8e"/>
+</g>
+<text x="554" y="96" fill="#3ecf8e" font-size="30" text-anchor="start" font-weight="600" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">v</text>
+<g opacity="1">
+<line x1="381.5" y1="231" x2="333.61001853452615" y2="266.81337744374565" stroke="#9b6dff" stroke-width="3" stroke-linecap="round" stroke-dasharray="8 6"/>
+<polygon points="324,274 330.16043970752406,262.2005685471731 337.05959736152823,271.4261863403182" fill="#9b6dff"/>
+</g>
+<text x="302" y="286" fill="#9b6dff" font-size="22" text-anchor="end" font-weight="500" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">mg sin37°</text>
+<g opacity="1">
+<line x1="381.5" y1="231" x2="431.81999473752626" y2="298.3850364311221" stroke="#c9d2e3" stroke-width="3" stroke-linecap="round" stroke-dasharray="8 6"/>
+<polygon points="439,308 427.2048122244649,301.8314389571095 436.4351772505876,294.9386339051347" fill="#c9d2e3"/>
+</g>
+<text x="452" y="318" fill="#c9d2e3" font-size="22" text-anchor="start" font-weight="500" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">mg cos37°</text>
+<text x="56" y="46" fill="#c9d2e3" font-size="22" text-anchor="start" font-weight="500" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">μ_k = 0.3，g = 10 m/s²</text>
+<line x1="56" y1="502" x2="848" y2="502" stroke="rgba(140,160,200,.22)" stroke-width="1.5" stroke-linecap="round" opacity="1"/>
+<circle cx="66" cy="528" r="5.5" fill="#e5484d" stroke="none" stroke-width="2" opacity="1"/>
+<text x="82" y="528" fill="#c9d2e3" font-size="18" text-anchor="start" font-weight="500" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">重力 mg</text>
+<circle cx="218" cy="528" r="5.5" fill="#5b8cff" stroke="none" stroke-width="2" opacity="1"/>
+<text x="234" y="528" fill="#c9d2e3" font-size="18" text-anchor="start" font-weight="500" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">支持力 N</text>
+<circle cx="366" cy="528" r="5.5" fill="#ff9f5a" stroke="none" stroke-width="2" opacity="1"/>
+<text x="382" y="528" fill="#c9d2e3" font-size="18" text-anchor="start" font-weight="500" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">摩擦力 f_k（沿斜面向上）</text>
+<circle cx="656" cy="528" r="5.5" fill="#3ecf8e" stroke="none" stroke-width="2" opacity="1"/>
+<text x="672" y="528" fill="#c9d2e3" font-size="18" text-anchor="start" font-weight="500" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">速度 v（沿斜面向下）</text>
+<circle cx="66" cy="556" r="5.5" fill="#9b6dff" stroke="none" stroke-width="2" opacity="1"/>
+<text x="82" y="556" fill="#c9d2e3" font-size="18" text-anchor="start" font-weight="500" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">沿斜面分力 mg sin37°</text>
+<circle cx="320" cy="556" r="5.5" fill="#c9d2e3" stroke="none" stroke-width="2" opacity="1"/>
+<text x="336" y="556" fill="#c9d2e3" font-size="18" text-anchor="start" font-weight="500" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">垂直斜面分力 mg cos37°</text>
+<text x="56" y="590" fill="#98a4bb" font-size="18" text-anchor="start" font-weight="500" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">小车沿斜面下滑：摩擦力沿斜面向上；N = mg cos37°</text>
+<text x="56" y="614" fill="#98a4bb" font-size="18" text-anchor="start" font-weight="500" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">沿斜面向下的合力 = mg sin37° − μ_k mg cos37°</text>
+</svg>

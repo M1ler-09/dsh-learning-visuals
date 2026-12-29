@@ -1,6 +1,6 @@
 {
   "name": "dsh-learning-visuals",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "private": true,
   "type": "module",
   "description": "Interactive diagrams, schematics and boxed key formulas for learning answers in DeepSeek Harness (DSH).",
@@ -13,6 +13,18 @@
   "bugs": {
     "url": "https://github.com/M1ler-09/dsh-learning-visuals/issues"
   },
+  "engines": {
+    "dsh": "^0.4.0-rc.1"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "education",
+    "interactive-visualization",
+    "physics",
+    "statistics"
+  ],
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",
@@ -21,6 +33,7 @@
   },
   "files": [
     "index.js",
+    "config.js",
     "prompt.js",
     "PROMPT.md",
     "client.js",
@@ -41,7 +54,9 @@
       "platform": "web",
       "immediately": true,
       "inject": [
-        "@deepseek-ai/dsh-client-ui-conversation"
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-plugin-manager"
       ]
     }
   }
