@@ -1,0 +1,48 @@
+{
+  "name": "dsh-learning-visuals",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Interactive diagrams, schematics and boxed key formulas for learning answers in DeepSeek Harness (DSH).",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/M1ler-09/dsh-learning-visuals.git"
+  },
+  "homepage": "https://github.com/M1ler-09/dsh-learning-visuals#readme",
+  "bugs": {
+    "url": "https://github.com/M1ler-09/dsh-learning-visuals/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "prompt.js",
+    "PROMPT.md",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node test-math.cjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}

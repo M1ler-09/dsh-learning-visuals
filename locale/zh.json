@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "图解学习",
+    "description": "在 DeepSeek Harness 的学习、解题和知识点讲解中自动插入可交互例图、物理/数学示意图，并用方框强调关键公式与步骤。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

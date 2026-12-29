@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Learning Visuals",
+    "description": "Adds interactive example diagrams, physics/math schematics, and boxed key formulas or steps to learning answers in DeepSeek Harness.",
+    "detail": "docs/DETAIL.md"
+  }
+}
