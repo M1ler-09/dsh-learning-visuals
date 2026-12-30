@@ -11,10 +11,10 @@
 ![Settings](https://img.shields.io/badge/settings-custom%20page-9b6dff.svg)
 
 <p align="center">
-  <a href="#schematic"><img src="docs/gallery/schematic.svg" width="860" alt="schematic 示例：小车沿 37° 斜面下滑的受力示意图"></a>
+  <img src="docs/preview.svg" width="860" alt="图解学习介绍图：正态分布互动曲线、重点方框与物理示意图">
 </p>
 <p align="center">
-  <sub><code>schematic</code> 自由示意图 · 小车沿 37° 斜面下滑的受力分析（由真实 <code>client.js</code> 渲染导出）</sub>
+  <sub><code>visual</code> 互动例图 · <code>keybox</code> 重点方框 · <code>schematic</code> 自由示意图</sub>
 </p>
 
 ## 这是什么
