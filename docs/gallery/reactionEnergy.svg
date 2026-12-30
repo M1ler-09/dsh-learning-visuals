@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 430" role="img" aria-label="放热反应的能量变化 · 放热 · Ea = 60 kJ/mol · ΔH = −40 kJ/mol" preserveAspectRatio="xMidYMid meet" width="860" height="430" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', system-ui, sans-serif">
+<rect x="0" y="0" width="860" height="430" fill="#0b0f17"/>
+<title>放热反应的能量变化</title>
+<line x1="72" y1="366.8253968253968" x2="826" y2="366.8253968253968" stroke="rgba(130,150,190,.11)" stroke-width="1"/>
+<line x1="67" y1="366.8253968253968" x2="72" y2="366.8253968253968" stroke="#5c6880" stroke-width="1.2"/>
+<text x="62" y="366.8253968253968" fill="#93a0b9" font-size="12.5" text-anchor="end" font-weight="500" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">−50</text>
+<line x1="72" y1="302.1428571428571" x2="826" y2="302.1428571428571" stroke="rgba(130,150,190,.11)" stroke-width="1"/>
+<line x1="67" y1="302.1428571428571" x2="72" y2="302.1428571428571" stroke="#5c6880" stroke-width="1.2"/>
+<text x="62" y="302.1428571428571" fill="#93a0b9" font-size="12.5" text-anchor="end" font-weight="500" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">−25</text>
+<line x1="72" y1="237.46031746031747" x2="826" y2="237.46031746031747" stroke="rgba(130,150,190,.11)" stroke-width="1"/>
+<line x1="67" y1="237.46031746031747" x2="72" y2="237.46031746031747" stroke="#5c6880" stroke-width="1.2"/>
+<text x="62" y="237.46031746031747" fill="#93a0b9" font-size="12.5" text-anchor="end" font-weight="500" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">0</text>
+<line x1="72" y1="172.77777777777777" x2="826" y2="172.77777777777777" stroke="rgba(130,150,190,.11)" stroke-width="1"/>
+<line x1="67" y1="172.77777777777777" x2="72" y2="172.77777777777777" stroke="#5c6880" stroke-width="1.2"/>
+<text x="62" y="172.77777777777777" fill="#93a0b9" font-size="12.5" text-anchor="end" font-weight="500" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">25</text>
+<line x1="72" y1="108.0952380952381" x2="826" y2="108.0952380952381" stroke="rgba(130,150,190,.11)" stroke-width="1"/>
+<line x1="67" y1="108.0952380952381" x2="72" y2="108.0952380952381" stroke="#5c6880" stroke-width="1.2"/>
+<text x="62" y="108.0952380952381" fill="#93a0b9" font-size="12.5" text-anchor="end" font-weight="500" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">50</text>
+<g class="lv-reactionEnergy-axes">
+<line x1="72" y1="40" x2="72" y2="372" stroke="#4d5a75" stroke-width="1.4"/>
+<line x1="72" y1="372" x2="826" y2="372" stroke="#4d5a75" stroke-width="1.4"/>
+</g>
+<line x1="158.71" y1="340.95238095238096" x2="298.2" y2="340.95238095238096" stroke="#ffb454" stroke-width="1.2" stroke-dasharray="4 5" opacity="0.32"/>
+<line class="lv-reactionEnergy-peakline" x1="260.5" y1="82.22222222222223" x2="614.88" y2="82.22222222222223" stroke="#9aa7c0" stroke-width="1.2" stroke-dasharray="5 6" opacity="0.5"/>
+<line class="lv-reactionEnergy-plateau" x1="109.7" y1="237.46031746031747" x2="298.2" y2="237.46031746031747" stroke="#c9d4ea" stroke-width="5" stroke-linecap="round"/>
+<line class="lv-reactionEnergy-plateau" x1="599.8" y1="340.95238095238096" x2="788.3" y2="340.95238095238096" stroke="#c9d4ea" stroke-width="5" stroke-linecap="round"/>
+<path class="lv-reactionEnergy-curve" d="M 298.20 237.46 C 343.44 237.46 403.76 82.22 449.00 82.22 C 494.24 82.22 554.56 340.95 599.80 340.95" fill="none" stroke="#6f9dff" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle class="lv-reactionEnergy-peak" cx="449" cy="82.22222222222223" r="4.6" fill="#7aa2ff" stroke="#0b0f17" stroke-width="2"/>
+<g class="lv-reactionEnergy-ea">
+<g opacity="1">
+<line x1="260.5" y1="228.46031746031747" x2="260.5" y2="91.22222222222223" stroke="#e56b6f" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="260.5,82.22222222222223 264.82,91.22222222222223 256.18,91.22222222222223" fill="#e56b6f"/>
+<polygon points="260.5,237.46031746031747 256.18,228.46031746031747 264.82,228.46031746031747" fill="#e56b6f"/>
+</g>
+<text x="272.5" y="127.00317460317461" fill="#e56b6f" font-size="14" text-anchor="start" font-weight="600" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">Ea</text>
+<text x="272.5" y="143.0031746031746" fill="#e58a8d" font-size="11.5" text-anchor="start" font-weight="500" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">60 kJ/mol</text>
+</g>
+<g class="lv-reactionEnergy-dh">
+<g opacity="1">
+<line x1="158.71" y1="246.46031746031747" x2="158.71" y2="331.95238095238096" stroke="#ffb454" stroke-width="2.6" stroke-linecap="round"/>
+<polygon points="158.71,340.95238095238096 154.39000000000001,331.95238095238096 163.03,331.95238095238096" fill="#ffb454"/>
+<polygon points="158.71,237.46031746031747 163.03,246.46031746031747 154.39000000000001,246.46031746031747" fill="#ffb454"/>
+</g>
+<text x="148.71" y="281.2063492063492" fill="#ffb454" font-size="14" text-anchor="end" font-weight="600" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">ΔH</text>
+<text x="148.71" y="297.2063492063492" fill="#ffc988" font-size="11.5" text-anchor="end" font-weight="500" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">−40 kJ/mol</text>
+</g>
+<text x="222.8" y="220.46031746031747" fill="#c3cfe6" font-size="14" text-anchor="middle" font-weight="500" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">反应物</text>
+<text x="694.05" y="323.95238095238096" fill="#c3cfe6" font-size="14" text-anchor="middle" font-weight="500" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">生成物</text>
+<text x="449" y="63.22222222222223" fill="#eef2f8" font-size="14" text-anchor="middle" font-weight="600" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">过渡态</text>
+<rect x="742" y="9" width="84" height="24" rx="12" fill="rgba(229,107,111,.15)" stroke="rgba(229,107,111,.48)" stroke-width="1"/>
+<text x="784" y="21.5" fill="#f0979a" font-size="13" text-anchor="middle" font-weight="650" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">放热反应</text>
+<text x="72" y="22" fill="#93a0b9" font-size="13.5" text-anchor="start" font-weight="500" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">能量 (kJ/mol)</text>
+<text x="826" y="407" fill="#93a0b9" font-size="13.5" text-anchor="end" font-weight="500" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">反应进程 →</text>
+</svg>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 560" role="img" aria-label="矩阵线性变换 · det = 0.75 · A·v = (1.5, 1.5) · 可逆" preserveAspectRatio="xMidYMid meet" width="700" height="560" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', system-ui, sans-serif">
+<rect x="0" y="0" width="700" height="560" fill="#0b0f17"/>
+<title>矩阵线性变换</title>
+<line x1="191.33333333333334" y1="438.66666666666663" x2="191.33333333333334" y2="121.33333333333334" stroke="rgba(130,150,190,.12)" stroke-width="1"/>
+<line x1="191.33333333333334" y1="438.66666666666663" x2="508.66666666666663" y2="438.66666666666663" stroke="rgba(130,150,190,.12)" stroke-width="1"/>
+<line x1="112" y1="518" x2="270.6666666666667" y2="200.66666666666669" stroke="rgba(136,158,205,.26)" stroke-width="1.1"/>
+<line x1="112" y1="518" x2="429.3333333333333" y2="359.3333333333333" stroke="rgba(136,158,205,.26)" stroke-width="1.1"/>
+<line x1="244.22222222222223" y1="438.66666666666663" x2="244.22222222222223" y2="121.33333333333334" stroke="rgba(130,150,190,.12)" stroke-width="1"/>
+<line x1="191.33333333333334" y1="385.77777777777777" x2="508.66666666666663" y2="385.77777777777777" stroke="rgba(130,150,190,.12)" stroke-width="1"/>
+<line x1="164.8888888888889" y1="491.55555555555554" x2="323.55555555555554" y2="174.22222222222223" stroke="rgba(136,158,205,.26)" stroke-width="1.1"/>
+<line x1="138.44444444444446" y1="465.1111111111111" x2="455.77777777777777" y2="306.44444444444446" stroke="rgba(136,158,205,.26)" stroke-width="1.1"/>
+<line x1="297.1111111111111" y1="438.66666666666663" x2="297.1111111111111" y2="121.33333333333334" stroke="rgba(130,150,190,.12)" stroke-width="1"/>
+<line x1="191.33333333333334" y1="332.8888888888889" x2="508.66666666666663" y2="332.8888888888889" stroke="rgba(130,150,190,.12)" stroke-width="1"/>
+<line x1="217.77777777777777" y1="465.1111111111111" x2="376.44444444444446" y2="147.77777777777777" stroke="rgba(136,158,205,.26)" stroke-width="1.1"/>
+<line x1="164.8888888888889" y1="412.22222222222223" x2="482.22222222222223" y2="253.55555555555554" stroke="rgba(136,158,205,.26)" stroke-width="1.1"/>
+<line x1="350" y1="438.66666666666663" x2="350" y2="121.33333333333334" stroke="rgba(130,150,190,.30)" stroke-width="1.3"/>
+<line x1="191.33333333333334" y1="280" x2="508.66666666666663" y2="280" stroke="rgba(130,150,190,.30)" stroke-width="1.3"/>
+<line x1="270.6666666666667" y1="438.66666666666663" x2="429.3333333333333" y2="121.33333333333334" stroke="rgba(142,166,222,.52)" stroke-width="1.5"/>
+<line x1="191.33333333333334" y1="359.3333333333333" x2="508.66666666666663" y2="200.66666666666669" stroke="rgba(142,166,222,.52)" stroke-width="1.5"/>
+<line x1="402.8888888888889" y1="438.66666666666663" x2="402.8888888888889" y2="121.33333333333334" stroke="rgba(130,150,190,.12)" stroke-width="1"/>
+<line x1="191.33333333333334" y1="227.11111111111111" x2="508.66666666666663" y2="227.11111111111111" stroke="rgba(130,150,190,.12)" stroke-width="1"/>
+<line x1="323.55555555555554" y1="412.22222222222223" x2="482.22222222222223" y2="94.88888888888891" stroke="rgba(136,158,205,.26)" stroke-width="1.1"/>
+<line x1="217.77777777777777" y1="306.44444444444446" x2="535.1111111111111" y2="147.77777777777777" stroke="rgba(136,158,205,.26)" stroke-width="1.1"/>
+<line x1="455.77777777777777" y1="438.66666666666663" x2="455.77777777777777" y2="121.33333333333334" stroke="rgba(130,150,190,.12)" stroke-width="1"/>
+<line x1="191.33333333333334" y1="174.22222222222223" x2="508.66666666666663" y2="174.22222222222223" stroke="rgba(130,150,190,.12)" stroke-width="1"/>
+<line x1="376.44444444444446" y1="385.77777777777777" x2="535.1111111111111" y2="68.44444444444446" stroke="rgba(136,158,205,.26)" stroke-width="1.1"/>
+<line x1="244.22222222222223" y1="253.55555555555554" x2="561.5555555555555" y2="94.88888888888891" stroke="rgba(136,158,205,.26)" stroke-width="1.1"/>
+<line x1="508.66666666666663" y1="438.66666666666663" x2="508.66666666666663" y2="121.33333333333334" stroke="rgba(130,150,190,.12)" stroke-width="1"/>
+<line x1="191.33333333333334" y1="121.33333333333334" x2="508.66666666666663" y2="121.33333333333334" stroke="rgba(130,150,190,.12)" stroke-width="1"/>
+<line x1="429.3333333333333" y1="359.3333333333333" x2="588" y2="42" stroke="rgba(136,158,205,.26)" stroke-width="1.1"/>
+<line x1="270.6666666666667" y1="200.66666666666669" x2="588" y2="42" stroke="rgba(136,158,205,.26)" stroke-width="1.1"/>
+<polygon points="350,280 402.8888888888889,280 402.8888888888889,227.11111111111111 350,227.11111111111111" fill="rgba(238,242,248,.03)" stroke="rgba(238,242,248,.26)" stroke-width="1.2" stroke-dasharray="4 4"/>
+<polygon points="350,280 402.8888888888889,253.55555555555554 429.3333333333333,200.66666666666669 376.44444444444446,227.11111111111111" fill="rgba(165,139,255,.16)" stroke="#a58bff" stroke-width="1.7" stroke-linejoin="round"/>
+<g opacity="0.9">
+<line x1="350" y1="280" x2="396.52492785821" y2="233.47507214179004" stroke="#9aa7bd" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="6 6"/>
+<polygon points="402.8888888888889,227.11111111111111 399.57962915293587,236.5297734365159 393.4702265634841,230.42037084706416" fill="#9aa7bd"/>
+</g>
+<g opacity="1">
+<line x1="350" y1="280" x2="392.15576259688993" y2="258.92211870155506" stroke="#5b8cff" stroke-width="3.6" stroke-linecap="round"/>
+<polygon points="402.8888888888889,253.55555555555554 394.7317129069697,264.07401932171456 389.5798122868102,253.77021808139554" fill="#5b8cff"/>
+</g>
+<g opacity="1">
+<line x1="350" y1="280" x2="371.07788129844494" y2="237.8442374031101" stroke="#3ecf8e" stroke-width="3.6" stroke-linecap="round"/>
+<polygon points="376.44444444444446,227.11111111111111 376.22978191860443,240.42018771318985 365.92598067828544,235.26828709303035" fill="#3ecf8e"/>
+</g>
+<g opacity="1">
+<line x1="350" y1="280" x2="420.84805195909473" y2="209.15194804090527" stroke="#ffb454" stroke-width="3.4" stroke-linecap="round"/>
+<polygon points="429.3333333333333,200.66666666666669 424.92098701872925,213.22488310053978 416.7751168994602,205.07901298127075" fill="#ffb454"/>
+</g>
+<circle cx="402.8888888888889" cy="227.11111111111111" r="4.4" fill="#b6c2d6" stroke="#0b0f17" stroke-width="1.6"/>
+<circle cx="402.8888888888889" cy="253.55555555555554" r="4.4" fill="#7aa2ff" stroke="#0b0f17" stroke-width="1.6"/>
+<circle cx="376.44444444444446" cy="227.11111111111111" r="4.4" fill="#6fe0aa" stroke="#0b0f17" stroke-width="1.6"/>
+<circle cx="429.3333333333333" cy="200.66666666666669" r="4.4" fill="#ffb454" stroke="#0b0f17" stroke-width="1.6"/>
+<circle cx="350" cy="280" r="3.4" fill="#eef2f8" stroke="#0b0f17" stroke-width="1.4"/>
+<text x="431.51055900088625" y="239.24472049955688" fill="#7aa2ff" font-size="14" font-weight="650" text-anchor="start" dominant-baseline="middle" paint-order="stroke" stroke="#0b0f17" stroke-width="3.2" stroke-linejoin="round" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">Ae₁</text>
+<text x="384.4942891634437" y="211.01142167311264" fill="#6fe0aa" font-size="14" font-weight="650" text-anchor="middle" dominant-baseline="middle" paint-order="stroke" stroke="#0b0f17" stroke-width="3.2" stroke-linejoin="round" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">Ae₂</text>
+<text x="442.06125539469116" y="187.93874460530884" fill="#ffc27a" font-size="14" font-weight="650" text-anchor="start" dominant-baseline="middle" paint-order="stroke" stroke="#0b0f17" stroke-width="3.2" stroke-linejoin="round" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">Av</text>
+<text x="414.9097041690602" y="239.13192639128243" fill="#b6c2d6" font-size="14" font-weight="600" text-anchor="start" dominant-baseline="middle" paint-order="stroke" stroke="#0b0f17" stroke-width="3.2" stroke-linejoin="round" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">v</text>
+<text x="361" y="16" fill="#8d9ab2" font-size="13" font-weight="600" text-anchor="start" dominant-baseline="middle" paint-order="stroke" stroke="#0b0f17" stroke-width="3" stroke-linejoin="round" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">y</text>
+<text x="689" y="266" fill="#8d9ab2" font-size="13" font-weight="600" text-anchor="end" dominant-baseline="middle" paint-order="stroke" stroke="#0b0f17" stroke-width="3" stroke-linejoin="round" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">x</text>
+<text x="341" y="293" fill="#8d9ab2" font-size="12" font-weight="600" text-anchor="end" dominant-baseline="middle" paint-order="stroke" stroke="#0b0f17" stroke-width="3" stroke-linejoin="round" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">O</text>
+</svg>

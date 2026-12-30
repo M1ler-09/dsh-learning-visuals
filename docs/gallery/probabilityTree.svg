@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 520" role="img" aria-label="贝叶斯公式：检测阳性后的概率 · P(A) = 0.01 · P(+|A) = 0.95 · P(+|¬A) = 0.05 · P(A|+) = 0.161（16.1%）" preserveAspectRatio="xMidYMid meet" width="840" height="520" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', system-ui, sans-serif">
+<rect x="0" y="0" width="840" height="520" fill="#0b0f17"/>
+<title>贝叶斯公式：检测阳性后的概率</title>
+<line x1="64" y1="260" x2="302" y2="150" stroke="#5b8cff" stroke-width="2.055" opacity="0.95" stroke-linecap="round"/>
+<line x1="64" y1="260" x2="302" y2="370" stroke="#7c889e" stroke-width="7.445" opacity="0.8" stroke-linecap="round"/>
+<line x1="302" y1="150" x2="544" y2="75" stroke="#3ecf8e" stroke-width="7.225" opacity="1" stroke-linecap="round"/>
+<line x1="302" y1="150" x2="544" y2="215" stroke="#5f6c84" stroke-width="2.2750000000000004" opacity="0.58" stroke-linecap="round"/>
+<line x1="302" y1="370" x2="544" y2="305" stroke="#ffb454" stroke-width="2.275" opacity="1" stroke-linecap="round"/>
+<line x1="302" y1="370" x2="544" y2="445" stroke="#5f6c84" stroke-width="7.225" opacity="0.58" stroke-linecap="round"/>
+<circle cx="64" cy="260" r="9" fill="#0b0f17" stroke="#eef2f8" stroke-width="2.5"/>
+<circle cx="64" cy="260" r="3.5" fill="#eef2f8"/>
+<text x="64" y="234" fill="#93a0b9" font-size="12" text-anchor="middle" font-weight="500" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">总体</text>
+<text x="185" y="184" fill="#a9c2ff" font-size="13" text-anchor="middle" font-weight="600" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">P(A) = 0.01</text>
+<text x="185" y="338" fill="#c3ccdb" font-size="13" text-anchor="middle" font-weight="550" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">P(¬A) = 0.99</text>
+<text x="423" y="92" fill="#8ee6c0" font-size="13" text-anchor="middle" font-weight="600" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">P(+|A) = 0.95</text>
+<text x="423" y="205" fill="#9ca8bc" font-size="13" text-anchor="middle" font-weight="500" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">P(−|A) = 0.05</text>
+<text x="423" y="317" fill="#ffd39c" font-size="13" text-anchor="middle" font-weight="600" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">P(+|¬A) = 0.05</text>
+<text x="423" y="431" fill="#9ca8bc" font-size="13" text-anchor="middle" font-weight="500" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">P(−|¬A) = 0.95</text>
+<text x="826" y="25" fill="#7f8ca3" font-size="11.5" text-anchor="end" font-weight="600" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">联合概率</text>
+<rect x="279" y="132" width="46" height="36" rx="12" fill="#121e33" stroke="#5b8cff" stroke-width="2"/>
+<text x="302" y="151" fill="#dbe8ff" font-size="15.5" text-anchor="middle" font-weight="650" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">A</text>
+<rect x="275" y="352" width="54" height="36" rx="12" fill="#171e2b" stroke="#7c889e" stroke-width="2"/>
+<text x="302" y="371" fill="#d7dfed" font-size="15.5" text-anchor="middle" font-weight="650" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">¬A</text>
+<g class="lv-probabilityTree-leaf">
+<line x1="549" y1="75" x2="562" y2="75" stroke="#3ecf8e" stroke-width="2.2" opacity="1" stroke-linecap="round"/>
+<circle cx="544" cy="75" r="6" fill="#3ecf8e" stroke="#0b0f17" stroke-width="2" opacity="1"/>
+<rect x="562" y="46" width="264" height="58" rx="10" fill="rgba(62,207,142,.075)" stroke="rgba(62,207,142,.4)" stroke-width="1.3"/>
+<text x="574" y="64" fill="#9be8c8" font-size="12.3" text-anchor="start" font-weight="550" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">P(A)P(+|A)</text>
+<rect x="766.5" y="53" width="47.5" height="18" rx="9" fill="rgba(62,207,142,.16)" stroke="rgba(62,207,142,.45)" stroke-width="1"/>
+<text x="790.25" y="62.5" fill="#9be8c8" font-size="10.3" text-anchor="middle" font-weight="600" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">真阳性</text>
+<text x="574" y="87" fill="#f0fff9" font-size="16.5" text-anchor="start" font-weight="650" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">0.0095</text>
+<text x="814" y="87" fill="#9be8c8" font-size="12.5" text-anchor="end" font-weight="600" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">0.95%</text>
+</g>
+<g class="lv-probabilityTree-leaf">
+<line x1="549" y1="215" x2="562" y2="215" stroke="#5f6c84" stroke-width="2.2" opacity="0.7" stroke-linecap="round"/>
+<circle cx="544" cy="215" r="6" fill="#5f6c84" stroke="#0b0f17" stroke-width="2" opacity="0.82"/>
+<rect x="562" y="186" width="264" height="58" rx="10" fill="rgba(120,137,165,.045)" stroke="rgba(130,150,190,.18)" stroke-width="1.3"/>
+<text x="574" y="204" fill="#aab6ca" font-size="12.3" text-anchor="start" font-weight="550" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">P(A)P(−|A)</text>
+<rect x="766.5" y="193" width="47.5" height="18" rx="9" fill="rgba(130,150,195,.1)" stroke="rgba(130,150,195,.26)" stroke-width="1"/>
+<text x="790.25" y="202.5" fill="#b6c1d5" font-size="10.3" text-anchor="middle" font-weight="600" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">假阴性</text>
+<text x="574" y="227" fill="#e7edf8" font-size="16.5" text-anchor="start" font-weight="650" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">0.0005</text>
+<text x="814" y="227" fill="#9aa7bd" font-size="12.5" text-anchor="end" font-weight="600" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">0.05%</text>
+</g>
+<g class="lv-probabilityTree-leaf">
+<line x1="549" y1="305" x2="562" y2="305" stroke="#ffb454" stroke-width="2.2" opacity="1" stroke-linecap="round"/>
+<circle cx="544" cy="305" r="6" fill="#ffb454" stroke="#0b0f17" stroke-width="2" opacity="1"/>
+<rect x="562" y="276" width="264" height="58" rx="10" fill="rgba(255,180,84,.075)" stroke="rgba(255,180,84,.4)" stroke-width="1.3"/>
+<text x="574" y="294" fill="#ffd39c" font-size="12.3" text-anchor="start" font-weight="550" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">P(¬A)P(+|¬A)</text>
+<rect x="766.5" y="283" width="47.5" height="18" rx="9" fill="rgba(255,180,84,.15)" stroke="rgba(255,180,84,.45)" stroke-width="1"/>
+<text x="790.25" y="292.5" fill="#ffd39c" font-size="10.3" text-anchor="middle" font-weight="600" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">假阳性</text>
+<text x="574" y="317" fill="#fff7eb" font-size="16.5" text-anchor="start" font-weight="650" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">0.0495</text>
+<text x="814" y="317" fill="#ffd39c" font-size="12.5" text-anchor="end" font-weight="600" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">4.95%</text>
+</g>
+<g class="lv-probabilityTree-leaf">
+<line x1="549" y1="445" x2="562" y2="445" stroke="#5f6c84" stroke-width="2.2" opacity="0.7" stroke-linecap="round"/>
+<circle cx="544" cy="445" r="6" fill="#5f6c84" stroke="#0b0f17" stroke-width="2" opacity="0.82"/>
+<rect x="562" y="416" width="264" height="58" rx="10" fill="rgba(120,137,165,.045)" stroke="rgba(130,150,190,.18)" stroke-width="1.3"/>
+<text x="574" y="434" fill="#aab6ca" font-size="12.3" text-anchor="start" font-weight="550" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">P(¬A)P(−|¬A)</text>
+<rect x="766.5" y="423" width="47.5" height="18" rx="9" fill="rgba(130,150,195,.1)" stroke="rgba(130,150,195,.26)" stroke-width="1"/>
+<text x="790.25" y="432.5" fill="#b6c1d5" font-size="10.3" text-anchor="middle" font-weight="600" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">真阴性</text>
+<text x="574" y="457" fill="#e7edf8" font-size="16.5" text-anchor="start" font-weight="650" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">0.9405</text>
+<text x="814" y="457" fill="#9aa7bd" font-size="12.5" text-anchor="end" font-weight="600" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">94.05%</text>
+</g>
+<line x1="34" y1="502" x2="66" y2="502" stroke="#98a4bb" stroke-width="4" stroke-linecap="round"/>
+<text x="76" y="502" fill="#93a0b9" font-size="12" text-anchor="start" font-weight="500" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">线宽 ∝ 分支概率</text>
+</svg>

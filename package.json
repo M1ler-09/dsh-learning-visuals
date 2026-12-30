@@ -1,6 +1,6 @@
 {
   "name": "dsh-learning-visuals",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "private": true,
   "type": "module",
   "description": "Interactive diagrams, schematics and boxed key formulas for learning answers in DeepSeek Harness (DSH).",

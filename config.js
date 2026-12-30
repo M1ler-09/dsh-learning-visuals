@@ -61,16 +61,16 @@ export function buildPrompt(base, rawConfig) {
   )
   if (!cfg.preferSchematic) {
     text = text.replace(
-      '物理/数学题需要图形辅助时，**示意图（schematic）优先于其他图**。',
-      '物理/数学题需要图形辅助时，可以选择互动例图或示意图。',
+      '需要自由绘制且没有匹配的现成 type 时，**示意图（schematic）优先于其他图**；已有匹配 type 时优先用匹配类型（如电路用 `circuit`）。',
+      '需要自由绘制且没有匹配的现成 type 时，可以选择互动例图或示意图。',
     )
     text = text.replace(
-      '若题目需要图形辅助理解（高斯面、积分微元、受力、电路、光路等），优先画一张 `schematic`，哪怕因此省略其他交互图。',
-      '若题目需要图形辅助理解（高斯面、积分微元、受力、电路、光路等），也可以画一张 `schematic`。',
+      '若题目需要图形辅助理解但现成 type 不合适（高斯面、复杂受力、光路、几何辅助线等），优先画一张 `schematic`，哪怕因此省略其他交互图；已有匹配 type 时优先用对应 type（例如串 / 并联电路用 `circuit`）。',
+      '若题目需要图形辅助理解但现成 type 不合适（高斯面、复杂受力、光路、几何辅助线等），也可以画一张 `schematic`。',
     )
   }
   const disabled = []
-  if (!cfg.renderInteractive) disabled.push('互动例图与对比表格')
+  if (!cfg.renderInteractive) disabled.push('互动例图、对比表格与新图示')
   if (!cfg.renderSchematic) disabled.push('静态示意图（schematic）')
   if (!cfg.renderKeybox) disabled.push('重点方框（keybox）')
   if (disabled.length) {

@@ -2,10 +2,10 @@
 
 **让 DeepSeek Harness（DSH）在讲知识点、解题和复习时，自动在回答里画出可拖动的例图、可以自由绘制的示意图，并用重点方框框出关键公式。**
 
-![Version](https://img.shields.io/badge/version-1.3.0-5b8cff.svg)
+![Version](https://img.shields.io/badge/version-1.4.0-5b8cff.svg)
 ![License](https://img.shields.io/badge/license-MIT-3ecf8e.svg)
 ![DSH Plugin](https://img.shields.io/badge/DSH-plugin-6f9dff.svg)
-![Diagram types](https://img.shields.io/badge/diagrams-11%20types-9b6dff.svg)
+![Diagram types](https://img.shields.io/badge/diagrams-21%20types-9b6dff.svg)
 ![Fences](https://img.shields.io/badge/fences-visual%20%7C%20schematic%20%7C%20keybox-ffb454.svg)
 ![Build](https://img.shields.io/badge/build-no%20build-8c96aa.svg)
 ![Settings](https://img.shields.io/badge/settings-custom%20page-9b6dff.svg)
@@ -23,7 +23,7 @@
 
 | 围栏 | 写什么 | 渲染成什么 |
 |---|---|---|
-| `visual` | 单个 JSON 对象，`type` 为下文 11 种图示之一 | 带标题、深色 SVG 画板、交互控件（滑块 / 分段按钮 / 数字输入）与实时读数的卡片；`compareTable` 渲染为对比表格 |
+| `visual` | 单个 JSON 对象，`type` 为下文 21 种图示之一（含 `schematic` 与 `compareTable`） | 带标题、深色画板与实时读数的卡片；交互类型带滑块 / 分段按钮 / 数字输入，`substitution` / `schematic` 为静态图示，`compareTable` 渲染为对比表格 |
 | `schematic` | JSON（可省略 `type`，直接用 `schematic` 围栏） | 可自由绘制的静态示意图，带图例与图下注释 |
 | `keybox` | JSON 对象、数组或纯文本行 | GPT 风格的细边框公式重点框：居中、透明底、数学字体，用来强调最关键的公式与结论 |
 
@@ -35,7 +35,7 @@
 
 ## 预览一览
 
-下面所有 SVG 都由本仓库的 `client.js` 在 jsdom + React 18 中实际渲染后导出（`keybox.svg`、`compareTable.svg` 按组件最终样式绘制/导出）。每张图自带 `#0b0f17` 深色画板背景，在 GitHub 浅色 / 深色主题下都能直接显示。点击图片可跳到对应说明。
+下面所有预览图（SVG / PNG）都对应本仓库 `client.js` 的 jsdom + React 18 实际渲染结果（`keybox.svg`、`compareTable.svg` 按组件最终样式绘制/导出）。每张图自带 `#0b0f17` 深色画板背景，在 GitHub 浅色 / 深色主题下都能直接显示。点击图片可跳到对应说明。
 
 <table>
   <tr>
@@ -99,6 +99,56 @@
     </td>
   </tr>
   <tr>
+    <td width="50%" align="center">
+      <a href="#substitution"><img src="docs/gallery/substitution.png" width="100%" alt="substitution 示例：定积分换元换限对照"></a><br>
+      <sub><code>substitution</code> · 定积分换元：换限对照</sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="#riemannSum"><img src="docs/gallery/riemannSum.svg" width="100%" alt="riemannSum 示例：黎曼和逼近 ∫₀² x² dx"></a><br>
+      <sub><code>riemannSum</code> · 黎曼和与定积分</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="#numberLine"><img src="docs/gallery/numberLine.svg" width="100%" alt="numberLine 示例：数轴上的解集 (1, 3]"></a><br>
+      <sub><code>numberLine</code> · 数轴与区间解集</sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="#linearTransform"><img src="docs/gallery/linearTransform.svg" width="100%" alt="linearTransform 示例：2×2 矩阵线性变换与网格"></a><br>
+      <sub><code>linearTransform</code> · 2×2 矩阵线性变换</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="#vectorDecompose"><img src="docs/gallery/vectorDecompose.svg" width="100%" alt="vectorDecompose 示例：平面向量的正交分解"></a><br>
+      <sub><code>vectorDecompose</code> · 平面向量正交分解</sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="#circuit"><img src="docs/gallery/circuit.svg" width="100%" alt="circuit 示例：串联与并联电路"></a><br>
+      <sub><code>circuit</code> · 串联与并联电路</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="#reactionEnergy"><img src="docs/gallery/reactionEnergy.svg" width="100%" alt="reactionEnergy 示例：放热反应的能量变化"></a><br>
+      <sub><code>reactionEnergy</code> · 化学反应能量图</sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="#probabilityTree"><img src="docs/gallery/probabilityTree.svg" width="100%" alt="probabilityTree 示例：检测阳性后的贝叶斯概率"></a><br>
+      <sub><code>probabilityTree</code> · 概率树与贝叶斯</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="#arrayTrace"><img src="docs/gallery/arrayTrace.svg" width="100%" alt="arrayTrace 示例：二分查找追踪"></a><br>
+      <sub><code>arrayTrace</code> · 二分查找追踪</sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="#truthTable"><img src="docs/gallery/truthTable.svg" width="100%" alt="truthTable 示例：真值表与逻辑门"></a><br>
+      <sub><code>truthTable</code> · 真值表与逻辑门</sub>
+    </td>
+  </tr>
+  <tr>
     <td colspan="2" width="100%" align="center">
       <a href="#compareTable"><img src="docs/gallery/compareTable.svg" width="72%" alt="compareTable 示例：圆柱内部与外部对比表格"></a><br>
       <sub><code>compareTable</code> · 对比表格（圆柱内部与外部）</sub>
@@ -108,7 +158,7 @@
 
 ## 图示类型详解
 
-所有互动图示都接受 `title`、`caption` 等通用字段；下面每节给出用途、交互方式、教学场景和最小示例。
+所有 `visual` 图示都接受 `title`、`caption` 等通用字段；下面每节给出用途、交互方式、教学场景和最小示例。
 
 ### <a name="normal"></a>`normal` · 正态分布与置信区间
 
@@ -259,6 +309,136 @@
 {"type":"compareTable","title":"圆柱内部与外部对比","columns":["","内部 r < R","外部 r > R"],"rows":[["包围面积","πr²","πR²"],["包围电流","Jπr²","JπR²"],["磁场","μ₀Ir/(2πR²)","μ₀I/(2πr)"],["变化关系","B ∝ r","B ∝ 1/r"]],"caption":"内部 B 与 r 成正比，外部 B 与 r 成反比，在 r = R 处连续。"}
 ```
 
+### <a name="substitution"></a>`substitution` · 定积分换元：换限对照
+
+把“换元后忘记换积分限”和“同时换限”的正确做法上下对照，并用方框与箭头展示每个 x 对应的 u 值。适合在换元积分的第一道易错点上做强烈对比。
+
+- **交互**：静态对照图，无滑块；改写 `wrong` / `correct` / `pairs` / `substitution` 即可换题。
+- **读数**：错误 / 正确两种写法（默认标注“错误写法”“正确写法”）与每个 x → u 的映射。
+- **适合讲**：定积分换元必须同时换限、上限对上限 / 下限对下限、漏换限的典型错误。
+- **字段**：`substitution`（箭头上的换元式，默认 `"u = f(x)"`）、`wrong` 与 `correct`（`{label?, formula}`，默认错误 / 正确示例）、`pairs`（最多 4 项，`[{from, to, label?}]`，`label` 可覆盖该行箭头文字）、可选 `title` / `caption`。`formula` 可用 `∫_{下限}^{上限}` 写法。
+
+```json
+{"type":"substitution","title":"定积分换元：换限对照","substitution":"u = 2x⁴ + 1","wrong":{"label":"错误写法","formula":"1/8 ∫_{0}^{1} u² du"},"correct":{"label":"正确写法","formula":"1/8 ∫_{1}^{3} u² du"},"pairs":[{"from":"x = 1","to":"u = 3"},{"from":"x = 0","to":"u = 1"}],"caption":"换元必须同时换限：上限对上限、下限对下限。"}
+```
+
+### <a name="riemannSum"></a>`riemannSum` · 黎曼和与定积分
+
+把 `[a, b]` 分成 `n` 份，用矩形或梯形逼近曲线下方面积；拖动 `n`、切换法则，观察近似值如何趋近定积分。
+
+- **交互**：`n` 滑块（1–80，步长 1）、中点 / 左端点 / 右端点 / 梯形四个 Tabs，以及“重置”。
+- **读数**：近似值、精确值（高精度数值积分）与误差 `|approx − exact|`；图上显示 `∫_a^b f(x) dx`。
+- **适合讲**：定积分定义、黎曼和、矩形法 / 梯形法误差随 n 的变化。
+- **字段**：`expr`（默认 `"x^2"`，由表达式解析器读取）、`a` / `b`（默认 0 / 2）、`n`（整数，默认 8，范围 1–80）、`rule`（`"left"` / `"right"` / `"mid"` / `"trap"`，默认 `"mid"`）、可选 `title` / `caption`。
+
+```json
+{"type":"riemannSum","title":"黎曼和逼近 ∫₀² x² dx","expr":"x^2","a":0,"b":2,"n":8,"rule":"mid","caption":"n 增大时，矩形面积和趋近曲线下的真实面积。"}
+```
+
+### <a name="numberLine"></a>`numberLine` · 数轴与区间解集
+
+在一条数轴上高亮单个区间 `[a, b]`，用实心 / 空心端点区分开闭，还可打点标出临界点。拖动 `a`、`b` 或切换四种开闭状态，区间记号与长度同步更新。
+
+- **交互**：`a`、`b` 滑块（在 `min..max` 内，步长 0.1，保持 `a ≤ b`）；`[a,b]`、`[a,b)`、`(a,b]`、`(a,b)` 四个区间类型按钮；重置。
+- **读数**：解集记号（如 `x ∈ (1, 3]`）、区间长度与开闭说明。
+- **适合讲**：不等式解集、区间记号、开闭端点、简单交集 / 并集的结果表示。
+- **字段**：`min` / `max`（默认 −5 / 5）、`a` / `b`（默认 −1 / 2）、`leftClosed`（默认 `true`）、`rightClosed`（默认 `false`）、可选 `points`（`[{x, label?}]`）、`title` / `caption`。
+
+```json
+{"type":"numberLine","title":"数轴上的解集","min":-3,"max":5,"a":1,"b":3,"leftClosed":false,"rightClosed":true,"points":[{"x":-1,"label":"-1"}],"caption":"开区间用空心端点，闭区间用实心端点。"}
+```
+
+### <a name="linearTransform"></a>`linearTransform` · 2×2 矩阵线性变换
+
+把 2×2 矩阵作用在整张网格、基向量、单位正方形和向量上，用几何方式看线性变换。拖动 `a`、`b`、`c`、`d`，网格与行列式读数实时变化。
+
+- **交互**：矩阵元素 `a` / `b` / `c` / `d` 滑块（−2..2，步长 0.1）；可选向量 `x` / `y` 滑块（−span..span，步长 0.25）；重置。
+- **读数**：`det = ad − bc`、`|det|`（面积缩放倍数）；`|det| < 1e-6` 时显示“奇异（不可逆）”。
+- **适合讲**：线性变换的几何意义、基向量与单位正方形的像、行列式与面积缩放、奇异矩阵。
+- **字段**：`matrix`（2×2 数组，默认 `[[1,0.5],[0.5,1]]`，布局 `[[a,b],[c,d]]`，映射 `(x,y) → (ax+by, cx+dy)`）、`vector`（默认 `[1,1]`）、`span`（网格半宽，默认 3，范围 1–8）、可选 `title` / `caption`。
+
+```json
+{"type":"linearTransform","title":"矩阵线性变换","matrix":[[1,0.5],[0.5,1]],"vector":[1,1],"caption":"拖动矩阵元素，观察网格、基向量与单位正方形如何变化；行列式等于面积缩放倍数。"}
+```
+
+### <a name="vectorDecompose"></a>`vectorDecompose` · 平面向量正交分解
+
+从原点画出一个向量，并把它投影到 x、y 轴，得到正交分量 `vx`、`vy`。拖动模长与角度，观察分量、θ 角弧与勾股校验一起变化。
+
+- **交互**：模长 `|v|` 滑块（1–10，步长 0.1）、角度 `θ` 滑块（0–360°，步长 1°）与重置。
+- **读数**：`|v|`、`θ`、`vx = |v|cosθ`、`vy = |v|sinθ`（保留 3 位小数），以及 `vx² + vy² = |v|²` 的校验。
+- **适合讲**：平面向量的正交分解、三角函数求分量、投影与合成。
+- **字段**：`magnitude`（默认 5，范围 1–10）、`angle`（与 x 轴正方向夹角，单位为度，默认 37，范围 0–360）、可选 `unit`（单位字符串，默认 `""`）、`title` / `caption`。
+
+```json
+{"type":"vectorDecompose","title":"平面向量的正交分解","magnitude":5,"angle":37,"caption":"把向量投影到 x、y 轴：vx = |v|cosθ，vy = |v|sinθ。"}
+```
+
+### <a name="circuit"></a>`circuit` · 串联与并联电路
+
+画出两个电阻的串联或并联电路，并同步给出等效电阻、总电流、分压 / 分流与总功率。切换模式或拖动 `U`、`R1`、`R2`，电路图和读数一起更新。
+
+- **交互**：串联 / 并联 Tabs；电压 `U` 滑块（1–24 V，步长 0.5）、`R1` / `R2` 滑块（1–20 Ω，步长 0.5）与重置。
+- **读数**：等效电阻 `Req`、总电流 `I`、串联的 `U1` / `U2` 或并联的 `I1` / `I2`、总功率 `P`。
+- **适合讲**：串联与并联的电流 / 电压规律、欧姆定律、等效电阻、电功率。
+- **字段**：`mode`（`"series"` 或 `"parallel"`，默认 `"series"`）、`voltage`（默认 12，范围 1–24 V）、`r1` / `r2`（默认 4 / 6，范围 1–20 Ω）、可选 `title` / `caption`。只支持两个电阻的串联或并联。
+
+```json
+{"type":"circuit","title":"串联与并联电路","mode":"series","voltage":12,"r1":4,"r2":6,"caption":"串联电流处处相等、电压按电阻分配；并联电压相同、电流按电阻反比分配。"}
+```
+
+### <a name="reactionEnergy"></a>`reactionEnergy` · 化学反应能量图
+
+用反应进程—能量曲线展示反应物、过渡态和产物，标出正反应活化能 `Ea` 与反应热 `ΔH`。切换放热 / 吸热、开关催化剂，观察峰高变化而 `ΔH` 不变。
+
+- **交互**：放热 / 吸热 Tabs；`Ea` 滑块（20–150 kJ/mol）、`|ΔH|` 滑块（10–120 kJ/mol）；“加催化剂 / 不加催化剂”按钮；重置。
+- **读数**：正反应活化能 `Ea`、`ΔH`（放热为负、吸热为正）、催化剂开启后的 `Ea′`（`0.6 × Ea`），并标明 `ΔH` 不变。
+- **适合讲**：放热 / 吸热反应的能量图、活化能与过渡态、催化剂降低活化能的原理。
+- **字段**：`exothermic`（默认 `true`，放热）、`ea`（默认 60，范围 20–150 kJ/mol）、`enthalpy`（`|ΔH|`，默认 40，范围 10–120 kJ/mol）、`catalyst`（默认 `false`，是否显示催化剂曲线）、可选 `title` / `caption`。
+
+```json
+{"type":"reactionEnergy","title":"放热反应的能量变化","exothermic":true,"ea":60,"enthalpy":40,"catalyst":false,"caption":"活化能是反应物到过渡态的能量差；催化剂降低活化能，但不改变 ΔH。"}
+```
+
+### <a name="probabilityTree"></a>`probabilityTree` · 概率树与贝叶斯
+
+把 `P(A)`、`P(+|A)`、`P(+|¬A)` 展开成左→右的概率树，高亮阳性分支，并用贝叶斯公式算出 `P(A|+)`。拖动三个滑块，观察先验概率如何影响后验。
+
+- **交互**：`P(A)`、`P(+|A)`、`P(+|¬A)` 三个滑块与重置。
+- **读数**：各分支联合概率、`P(A|+) = P(A)P(+|A) / [P(A)P(+|A) + P(¬A)P(+|¬A)]` 的数值与百分比（默认约 16.1%）。
+- **适合讲**：条件概率、全概率公式、贝叶斯公式、基率谬误、检测阳性后的真实概率。
+- **字段**：`prior`（`P(A)`，默认 0.01，范围 0.01–0.5）、`sensitivity`（`P(+|A)`，默认 0.95，范围 0.5–1）、`falsePositive`（`P(+|¬A)`，默认 0.05，范围 0–0.5）、可选 `labels`（`{A, notA, pos, neg}`，默认 `{A:"A", notA:"¬A", pos:"+", neg:"−"}`）、`title` / `caption`。
+
+```json
+{"type":"probabilityTree","title":"贝叶斯公式：检测阳性后的概率","prior":0.01,"sensitivity":0.95,"falsePositive":0.05,"caption":"先验很低时，即使检测阳性，P(A|+) 也可能不高。"}
+```
+
+### <a name="arrayTrace"></a>`arrayTrace` · 二分查找追踪
+
+把二分查找的每一步摊开：数组格子上高亮当前区间 `[low, high]`、`mid` 与比较结果，并用步骤文字说明区间如何折半。用“上一步 / 下一步”逐步走完整过程。
+
+- **交互**：“上一步 / 下一步 / 重置”按钮（或步进滑块），显示第 k / n 步。
+- **读数**：比较次数、`low` / `high` / `mid` 索引、当前 `mid` 的元素值与目标值的大小关系、最终“找到 target，索引 …”或“未找到”。
+- **适合讲**：二分查找、循环不变式、有序数组、O(log n) 与每次排除一半区间。
+- **字段**：`algorithm`（默认 `"binarySearch"`，目前仅支持二分查找）、`array`（有序数组，默认 `[1,3,5,7,9,11,13]`，最多 14 项，元素为数字或短字符串）、`target`（默认 11）、可选 `title` / `caption`。
+
+```json
+{"type":"arrayTrace","title":"二分查找追踪","array":[1,3,5,7,9,11,13],"target":11,"caption":"每一步比较中间元素，排除一半区间。"}
+```
+
+### <a name="truthTable"></a>`truthTable` · 真值表与逻辑门
+
+选一种逻辑门，切换输入 A、B 的 0/1，图上同步亮起输出 Y、门符号与真值表当前行。覆盖 AND / OR / NOT / XOR / NAND / NOR / 蕴含 / 等价八种门。
+
+- **交互**：8 个逻辑门 Tabs；输入 A、B 的 0/1 切换按钮（NOT 时 B 禁用或隐藏）；重置。
+- **读数**：表达式（如 `A ∧ B = 1`）、逻辑门符号与输出 `Y` 指示灯；真值表二变量 4 行、NOT 为 2 行，当前输入所在行高亮。
+- **适合讲**：逻辑运算、真值表、与 / 或 / 非 / 异或 / 与非 / 或非 / 蕴含 / 等价、数字逻辑入门。
+- **字段**：`gate`（默认 `"and"`，可选 `and` / `or` / `not` / `xor` / `nand` / `nor` / `imply` / `equiv`）、`a` / `b`（初始输入，0 或 1，默认 0）、可选 `title` / `caption`。
+
+```json
+{"type":"truthTable","title":"真值表与逻辑门","gate":"and","a":1,"b":1,"caption":"AND：只有两个输入都为 1，输出才为 1。"}
+```
+
 ### <a name="keybox"></a>`keybox` · 公式重点框（GPT 风格）
 
 模仿 ChatGPT 输出公式时的重点标注：**细边框、居中、透明底、数学衬线字体**。一个方框只放最核心的公式，少而精，比正文更醒目。
@@ -328,8 +508,8 @@
 
 插件由三部分组成：
 
-1. **Host 提示词段**（`index.js` → `config.js` / `prompt.js` / `PROMPT.md`）：通过 `systemPrompt.section` 把图示规格、JSON 字段与组合示例注入系统提示词，告诉模型何时以及如何输出 `visual`（含 `compareTable` 表格）/ `schematic` / `keybox` 围栏；`maxVisuals`、`maxKeyboxes`、`preferSchematic` 和渲染开关会动态改写提示词。
-2. **Client 渲染层**（`client.js`）：通过 `window.__ModuleLoader__` 注册，向 `conversation.chat.markdown.fence` 槽位注册 `visual`、`keybox`、`schematic` 三个围栏渲染器；`visual` 下支持 10 种互动图示与 `compareTable` 对比表格。围栏内 JSON 合法时渲染对应组件；否则显示解析错误卡片并保留源数据。关闭某类渲染后，对应围栏自动回退为普通代码块。
+1. **Host 提示词段**（`index.js` → `config.js` / `prompt.js` / `PROMPT.md`）：通过 `systemPrompt.section` 把图示规格、JSON 字段与组合示例注入系统提示词，告诉模型何时以及如何输出 `visual`（21 种图示，含 `compareTable` 表格）/ `schematic` / `keybox` 围栏；`maxVisuals`、`maxKeyboxes`、`preferSchematic` 和渲染开关会动态改写提示词。
+2. **Client 渲染层**（`client.js`）：通过 `window.__ModuleLoader__` 注册，向 `conversation.chat.markdown.fence` 槽位注册 `visual`、`keybox`、`schematic` 三个围栏渲染器；`visual` 下支持 21 种图示——18 种可交互图示、`substitution` / `schematic` 两种静态图示，以及 `compareTable` 对比表格。围栏内 JSON 合法时渲染对应组件；否则显示解析错误卡片并保留源数据。关闭某类渲染后，对应围栏自动回退为普通代码块。
 3. **设置页与更新检查**（`client.js` 内）：向 `plugins.row.config` 与 `plugins.bundle.config` 注册自定义设置页面，通过 DSH 的 `configForms` 读写 `.volatile()` 配置；页面内置 GitHub Releases 更新检查。
 
 普通代码块、数学块、diff 块和其他语言的围栏不受影响。图示颜色使用自带的深色绘图板（`#0b0f17` 舞台）以保证可读性，外围卡片、标题和控件颜色跟随 DSH 主题变量。
@@ -341,8 +521,8 @@ dsh-learning-visuals/
 ├─ index.js              # Host 入口：Config schema + learning-visuals:style 提示词段
 ├─ config.js             # 配置默认值、归一化与动态提示词拼装
 ├─ prompt.js             # 读取 PROMPT.md 并导出 PROMPT 文本
-├─ PROMPT.md             # 给模型的 visual / schematic / compareTable / keybox 规格说明与示例
-├─ client.js             # Client 渲染层：10 种互动图示 + 对比表格 + keybox + 设置页 + 更新检查（无构建步骤）
+├─ PROMPT.md             # 给模型的 21 种 visual 图示（含 compareTable）与 schematic / keybox 规格说明与示例
+├─ client.js             # Client 渲染层：21 种 visual 图示 + keybox + 设置页 + 更新检查（无构建步骤）
 ├─ cordis.patch.yml      # DSH bundle 声明（insert: learning-visuals）
 ├─ package.json          # exports / dsh.bundle / dsh.client 声明
 ├─ locale/
@@ -353,7 +533,7 @@ dsh-learning-visuals/
 │  ├─ DETAIL.md          # 插件详情页展示（引用 preview.svg）
 │  ├─ DETAIL.zh.md       # 中文详情页展示
 │  ├─ preview.svg        # 插件详情页预览图
-│  └─ gallery/           # README 展示图（13 张独立 SVG）
+│  └─ gallery/           # README 展示图（23 张：22 张 SVG + 1 张 PNG）
 ├─ test-math.cjs         # 统计分布与表达式解析单元测试
 ├─ LICENSE               # MIT
 └─ README.md
@@ -374,7 +554,7 @@ npm test
 - t 分布：`tCdf(2.1314495, 15) ≈ 0.975`、`invT(0.975, 15) ≈ 2.1314495`、`invT(0.975, 1) ≈ 12.7062` 等；
 - 表达式解析：`x*(1-x)`、`a*x^2 + sin(pi*x) - 2`、隐式乘法 `2x + 3(x-1)`，以及非法输入的错误处理。
 
-修改 `client.js` 的渲染或数学逻辑后，建议再做一次 DOM 冒烟测试：在 jsdom + React 18 中通过 `window.__ModuleLoader__` 加载 `client.js`，逐类型渲染并断言关键标签、滑块交互与错误卡片。本 README 的 `docs/gallery/*.svg` 即由该流程从真实组件渲染导出（`keybox.svg`、`compareTable.svg` 为按组件最终样式绘制的静态展示图），可用于人工对照。
+修改 `client.js` 的渲染或数学逻辑后，建议再做一次 DOM 冒烟测试：在 jsdom + React 18 中通过 `window.__ModuleLoader__` 加载 `client.js`，逐类型渲染并断言关键标签、滑块交互与错误卡片。本 README 的 `docs/gallery/` 预览图（SVG / PNG）即由该流程从真实组件渲染导出（`keybox.svg`、`compareTable.svg` 为按组件最终样式绘制的静态展示图），可用于人工对照。
 
 ## 设置与更新检查
 
@@ -383,7 +563,7 @@ npm test
 | 设置项 | 作用 |
 |---|---|
 | 注入学习提示词 | Host 是否向模型注入图解学习提示词；关闭后模型不再自动输出新图 |
-| 渲染例图与表格 | 控制 `normal` / `critical` / `interval` / `plot` / `incline` / `gaussCylinder` / `unitCircle` / `triangle` / `chargedDisk` / `compareTable` |
+| 渲染例图与表格 | 控制除 `schematic` 外的全部 `visual` 图示（含 `compareTable`）；`schematic` 与 `keybox` 由各自设置控制 |
 | 渲染静态示意图 | 控制 `schematic` 类型与 schematic 简写围栏 |
 | 渲染重点方框 | 控制 `keybox` 围栏 |
 | 每次最多图示数 | 1–4，写入提示词约束（默认 2） |
@@ -393,7 +573,7 @@ npm test
 
 关闭某类渲染后，已有或新输出的对应围栏会回退为普通代码块（源 JSON 仍可查看）。点“恢复默认”会清除用户覆盖值，恢复 schema 默认配置。
 
-**自检更新**：设置页会显示当前版本（`v1.3.0`）。开启自动检查或点击“检查更新”后，前端会请求
+**自检更新**：设置页会显示当前版本（`v1.4.0`）。开启自动检查或点击“检查更新”后，前端会请求
 `https://api.github.com/repos/M1ler-09/dsh-learning-visuals/releases/latest`，比较最新 tag 与当前版本，并显示以下状态之一：
 
 - 已是最新版本
@@ -408,6 +588,16 @@ npm test
 
 - 图示规格由模型按提示词生成；若模型输出了非法 JSON，会显示“图示数据无法解析”并保留源数据；`type` 缺失或未知时显示“不支持的图示类型”。
 - `plot` 使用内置的安全表达式解析器，不支持求和符号、分段函数等复杂语法；复杂图形建议拆成文字 + 多个简单图。
+- `substitution` 为静态对照图（无滑块），`pairs` 最多 4 项；只用于“错误写法 / 正确写法 + 换限映射”这类两栏对照，不替代完整推导。公式字符串使用轻量数学文本，不是完整 LaTeX。
+- `riemannSum` 的 `expr` 仍由同一安全表达式解析器读取，不支持求和符号、分段函数；`n` 范围为 1–80，只提供中点、左端点、右端点、梯形四种法则。
+- `numberLine` 一次只画单个区间 `[a,b]` 与若干 `points` 标记，不直接画多区间并集 / 交集；复杂集合请拆成多张图或配合文字说明。
+- `linearTransform` 只支持 2×2 矩阵与二维向量；`|det| < 1e-6` 时按奇异（不可逆）处理。
+- `vectorDecompose` 只支持二维向量，角度按 0–360° 处理；只做正交分解，不画任意斜坐标基。
+- `circuit` 只支持两个电阻的串联或并联，不含混联、电源内阻、电表与动态过程；功率按理想电源计算。
+- `reactionEnergy` 是单峰示意曲线；催化剂只是把峰高降为 `0.6 × Ea` 并保持 `ΔH` 不变，不表示真实基元反应步数或催化机理。
+- `probabilityTree` 只支持二分类事件与二值检测（A / ¬A、+ / −），不支持多级树或多分类。
+- `arrayTrace` 目前只实现 `binarySearch`（`algorithm` 仅取该值），数组最多 14 项且按有序数组使用，不追踪其他算法。
+- `truthTable` 只支持二输入逻辑门（NOT 为单输入），不含组合逻辑电路或多输入门。
 - 图形颜色使用自己的深色绘图板以保证可读性；外围卡片与控件跟随 DSH 主题。
 - 提示词约定同一回答最多 `maxVisuals`（默认 2）个 `visual`（含 `schematic`）、最多 `maxKeyboxes`（默认 4）个 `keybox`，避免刷屏；渲染层本身不做数量限制。
 - 自定义 `xTicks` / `yTicks` 的刻度标签按步长保留小数位（例如 `0.25` 步长会显示为 `0 / 0.25 / 0.5 / 0.75 / 1`）。

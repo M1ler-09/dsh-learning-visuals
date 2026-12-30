@@ -22,7 +22,7 @@
   <text x="76" y="67" fill="#8fa0c0" font-size="10.2">dsh-learning-visuals · interactive diagrams &amp; key boxes</text>
 
   <rect x="450" y="34" width="156" height="24" rx="12" fill="#5b8cff" fill-opacity=".14" stroke="#5b8cff" stroke-opacity=".38"/>
-  <text x="528" y="50" fill="#9fbcff" font-size="8.6" font-weight="600" letter-spacing="1" text-anchor="middle">v1.3 · SETTINGS · UPDATES</text>
+  <text x="528" y="50" fill="#9fbcff" font-size="8.6" font-weight="600" letter-spacing="1" text-anchor="middle">v1.4 · 21 TYPES · UPDATES</text>
 
   <!-- interactive normal distribution -->
   <path d="M62 244 C96 244 112 238 132 214 C154 188 165 142 183 114 C199 88 213 80 226 80 C240 80 253 90 269 114 C287 142 299 188 321 214 C341 238 357 244 390 244 Z" fill="url(#pv-area)"/>

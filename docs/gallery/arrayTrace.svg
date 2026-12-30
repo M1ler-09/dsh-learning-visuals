@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 360" role="img" aria-label="二分查找追踪 · target = 11 · 第 1 / 2 步：第 1 步：mid=3，a[3]=7 &lt; 11 → low=4" preserveAspectRatio="xMidYMid meet" width="860" height="360" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', system-ui, sans-serif">
+<rect x="0" y="0" width="860" height="360" fill="#0b0f17"/>
+<title>二分查找追踪</title>
+<text x="34" y="30" fill="#7aa2ff" font-size="14" text-anchor="start" font-weight="650" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">target = 11</text>
+<text x="826" y="30" fill="#98a4bb" font-size="12.5" text-anchor="end" font-weight="550" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">第 1 / 2 步</text>
+<path d="M 161 91 L 161 84 L 699 84 L 699 91" fill="none" stroke="#5b8cff" stroke-width="1.8" stroke-linecap="round" opacity="0.9"/>
+<text x="430" y="60" fill="#7aa2ff" font-size="12.5" text-anchor="middle" font-weight="600" opacity="1" dominant-baseline="middle" font-family="Inter, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans SC&quot;, system-ui, sans-serif">搜索区间 [0, 6]</text>
+<g>
+<text x="196" y="112" fill="#9db7f5" font-size="11.5" text-anchor="middle" font-weight="600" opacity="1" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">0</text>
+<rect class="lv-arrayTrace-cell" data-state="active" data-index="0" x="161" y="124" width="70" height="64" rx="10" fill="rgba(91,140,255,.16)" stroke="rgba(91,140,255,.62)" stroke-width="1.4"/>
+<text x="196" y="156.5" fill="#eef2f8" font-size="18" text-anchor="middle" font-weight="650" opacity="1" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">1</text>
+</g>
+<g>
+<text x="274" y="112" fill="#9db7f5" font-size="11.5" text-anchor="middle" font-weight="600" opacity="1" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">1</text>
+<rect class="lv-arrayTrace-cell" data-state="active" data-index="1" x="239" y="124" width="70" height="64" rx="10" fill="rgba(91,140,255,.16)" stroke="rgba(91,140,255,.62)" stroke-width="1.4"/>
+<text x="274" y="156.5" fill="#eef2f8" font-size="18" text-anchor="middle" font-weight="650" opacity="1" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">3</text>
+</g>
+<g>
+<text x="352" y="112" fill="#9db7f5" font-size="11.5" text-anchor="middle" font-weight="600" opacity="1" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">2</text>
+<rect class="lv-arrayTrace-cell" data-state="active" data-index="2" x="317" y="124" width="70" height="64" rx="10" fill="rgba(91,140,255,.16)" stroke="rgba(91,140,255,.62)" stroke-width="1.4"/>
+<text x="352" y="156.5" fill="#eef2f8" font-size="18" text-anchor="middle" font-weight="650" opacity="1" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">5</text>
+</g>
+<g>
+<text x="430" y="112" fill="#ffb454" font-size="11.5" text-anchor="middle" font-weight="600" opacity="1" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">3</text>
+<rect class="lv-arrayTrace-cell" data-state="mid" data-index="3" x="395" y="124" width="70" height="64" rx="10" fill="rgba(255,180,84,.22)" stroke="#ffb454" stroke-width="2.4"/>
+<text x="430" y="156.5" fill="#eef2f8" font-size="18" text-anchor="middle" font-weight="650" opacity="1" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">7</text>
+</g>
+<g>
+<text x="508" y="112" fill="#9db7f5" font-size="11.5" text-anchor="middle" font-weight="600" opacity="1" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">4</text>
+<rect class="lv-arrayTrace-cell" data-state="active" data-index="4" x="473" y="124" width="70" height="64" rx="10" fill="rgba(91,140,255,.16)" stroke="rgba(91,140,255,.62)" stroke-width="1.4"/>
+<text x="508" y="156.5" fill="#eef2f8" font-size="18" text-anchor="middle" font-weight="650" opacity="1" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">9</text>
+</g>
+<g>
+<text x="586" y="112" fill="#9db7f5" font-size="11.5" text-anchor="middle" font-weight="600" opacity="1" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">5</text>
+<rect class="lv-arrayTrace-cell" data-state="active" data-index="5" x="551" y="124" width="70" height="64" rx="10" fill="rgba(91,140,255,.16)" stroke="rgba(91,140,255,.62)" stroke-width="1.4"/>
+<text x="586" y="156.5" fill="#eef2f8" font-size="18" text-anchor="middle" font-weight="650" opacity="1" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">11</text>
+</g>
+<g>
+<text x="664" y="112" fill="#9db7f5" font-size="11.5" text-anchor="middle" font-weight="600" opacity="1" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">6</text>
+<rect class="lv-arrayTrace-cell" data-state="active" data-index="6" x="629" y="124" width="70" height="64" rx="10" fill="rgba(91,140,255,.16)" stroke="rgba(91,140,255,.62)" stroke-width="1.4"/>
+<text x="664" y="156.5" fill="#eef2f8" font-size="18" text-anchor="middle" font-weight="650" opacity="1" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">13</text>
+</g>
+<g>
+<polygon points="196,191 191,199 201,199" fill="#7aa2ff"/>
+<line x1="196" y1="198" x2="196" y2="257" stroke="#7aa2ff" stroke-width="1.4" opacity="0.6"/>
+</g>
+<g>
+<polygon points="430,191 425,199 435,199" fill="#ffb454"/>
+<line x1="430" y1="198" x2="430" y2="223" stroke="#ffb454" stroke-width="1.4" opacity="0.6"/>
+</g>
+<g>
+<polygon points="664,191 659,199 669,199" fill="#5b8cff"/>
+<line x1="664" y1="198" x2="664" y2="291" stroke="#5b8cff" stroke-width="1.4" opacity="0.6"/>
+</g>
+<g class="lv-arrayTrace-ptr" data-ptype="low" data-index="0">
+<rect x="165" y="258" width="62" height="22" rx="7" fill="#0e141f" stroke="#7aa2ff" stroke-width="1.3"/>
+<text x="196" y="269.5" fill="#7aa2ff" font-size="11.5" text-anchor="middle" font-weight="650" opacity="1" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">low=0</text>
+</g>
+<g class="lv-arrayTrace-ptr" data-ptype="mid" data-index="3">
+<rect x="399" y="224" width="62" height="22" rx="7" fill="#0e141f" stroke="#ffb454" stroke-width="1.3"/>
+<text x="430" y="235.5" fill="#ffb454" font-size="11.5" text-anchor="middle" font-weight="650" opacity="1" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">mid=3</text>
+</g>
+<g class="lv-arrayTrace-ptr" data-ptype="high" data-index="6">
+<rect x="633" y="292" width="62" height="22" rx="7" fill="#0e141f" stroke="#5b8cff" stroke-width="1.3"/>
+<text x="664" y="303.5" fill="#5b8cff" font-size="11.5" text-anchor="middle" font-weight="650" opacity="1" dominant-baseline="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">high=6</text>
+</g>
+</svg>
