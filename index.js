@@ -47,7 +47,7 @@ export const Config = z.object({
     .volatile(),
   renderInteractive: z.boolean()
     .default(DEFAULT_CONFIG.renderInteractive)
-    .description('渲染互动例图（normal / critical / interval / plot / incline / gaussCylinder / unitCircle / triangle / chargedDisk）')
+    .description('渲染例图与对比表格（normal / critical / interval / plot / incline / gaussCylinder / unitCircle / triangle / chargedDisk / compareTable）')
     .volatile(),
   renderSchematic: z.boolean()
     .default(DEFAULT_CONFIG.renderSchematic)

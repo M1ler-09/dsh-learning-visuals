@@ -87,6 +87,7 @@ window.__ModuleLoader__.load({
         'tri.area': '面积',
         'tri.perimeter': '周长',
         'schematic.title': '物理示意图',
+        'table.title': '对比表格',
         'disk.title': '带电圆盘轴线上 P 点的电场',
         'disk.r': '圆环半径 r/R',
         'disk.z': 'P 点高度 z/R',
@@ -101,8 +102,8 @@ window.__ModuleLoader__.load({
         'settings.section.update': '更新检查',
         'settings.promptEnabled.label': '注入学习提示词',
         'settings.promptEnabled.desc': '开启后，模型会在讲解和解题时自动输出 visual / schematic / keybox 块。',
-        'settings.renderInteractive.label': '渲染互动例图',
-        'settings.renderInteractive.desc': 'normal、critical、interval、plot、incline、gaussCylinder、unitCircle、triangle、chargedDisk。',
+        'settings.renderInteractive.label': '渲染例图与表格',
+        'settings.renderInteractive.desc': 'normal、critical、interval、plot、incline、gaussCylinder、unitCircle、triangle、chargedDisk、compareTable。',
         'settings.renderSchematic.label': '渲染静态示意图',
         'settings.renderSchematic.desc': 'schematic / ```schematic：高斯面、受力图、圆盘分割、电路、光路等。',
         'settings.renderKeybox.label': '渲染重点方框',
@@ -137,7 +138,7 @@ window.__ModuleLoader__.load({
         'settings.githubRepo': 'GitHub 仓库',
         'settings.checkedAt': '上次检查：',
         'settings.footnote': '设置会写入 DSH profile 配置，提示词与渲染层即时生效，无需重启。',
-        'settings.summary': 'v1.2.0 · 互动图 / 示意图 / 重点方框 · 可在插件页配置',
+        'settings.summary': 'v1.3.0 · 例图 / 表格 / 示意图 / 重点方框 · 可在插件页配置',
       },
       en: {
         'badge.figure': 'Interactive figure',
@@ -218,6 +219,7 @@ window.__ModuleLoader__.load({
         'tri.area': 'Area',
         'tri.perimeter': 'Perimeter',
         'schematic.title': 'Physics schematic',
+        'table.title': 'Comparison table',
         'disk.title': 'Electric field on the axis of a charged disk',
         'disk.r': 'Ring radius r/R',
         'disk.z': 'Height z/R',
@@ -232,8 +234,8 @@ window.__ModuleLoader__.load({
         'settings.section.update': 'Updates',
         'settings.promptEnabled.label': 'Inject learning prompt',
         'settings.promptEnabled.desc': 'Let the model automatically emit visual / schematic / keybox blocks in explanations and solutions.',
-        'settings.renderInteractive.label': 'Render interactive figures',
-        'settings.renderInteractive.desc': 'normal, critical, interval, plot, incline, gaussCylinder, unitCircle, triangle, chargedDisk.',
+        'settings.renderInteractive.label': 'Render figures & tables',
+        'settings.renderInteractive.desc': 'normal, critical, interval, plot, incline, gaussCylinder, unitCircle, triangle, chargedDisk, compareTable.',
         'settings.renderSchematic.label': 'Render schematics',
         'settings.renderSchematic.desc': 'schematic / ```schematic: Gaussian surfaces, force diagrams, disk rings, circuits, optics and more.',
         'settings.renderKeybox.label': 'Render key boxes',
@@ -268,7 +270,7 @@ window.__ModuleLoader__.load({
         'settings.githubRepo': 'GitHub repository',
         'settings.checkedAt': 'Last checked: ',
         'settings.footnote': 'Settings are saved to the DSH profile; prompt and renderers update live without restarting.',
-        'settings.summary': 'v1.2.0 · interactive, schematic & keybox rendering',
+        'settings.summary': 'v1.3.0 · figures, tables, schematics & keyboxes',
       },
     }
 
@@ -282,7 +284,7 @@ window.__ModuleLoader__.load({
       return DICTS.zh[key] || key
     }
 
-    const PLUGIN_VERSION = '1.2.0'
+    const PLUGIN_VERSION = '1.3.0'
     const PACKAGE_NAME = 'dsh-learning-visuals'
     const ROW_ID = 'learning-visuals'
     const ROW_CONFIG_KEY = PACKAGE_NAME + '#' + ROW_ID
@@ -414,13 +416,12 @@ window.__ModuleLoader__.load({
 .lv-command{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;border-radius:11px;border:1px solid var(--dsw-alias-border-l1,rgba(140,160,200,.24));background:var(--dsw-alias-bg-layer-2,rgba(130,150,195,.06))}
 .lv-command-label{font-size:11px;color:var(--dsw-alias-label-secondary,#98a4bb);margin-bottom:2px}
 .lv-command-code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:16px;font-weight:600;color:var(--dsw-alias-label-primary,#eef2f8);word-break:break-all}
-.lv-keybox{margin:16px 0;display:flex;flex-direction:column;gap:8px}
-.lv-keybox-head{display:flex;align-items:center;gap:7px;font-size:12px;font-weight:650;color:var(--dsw-alias-state-warn-primary,#d98a1a);letter-spacing:.04em;padding-left:2px}
-.lv-keybox-item{border:1px solid rgba(255,180,84,.48);border-left:4px solid #ffb454;border-radius:12px;padding:11px 14px;background:linear-gradient(180deg,rgba(255,180,84,.08),rgba(255,180,84,.015)),var(--dsw-alias-bg-layer-1,#181b22);box-shadow:0 1px 2px rgba(0,0,0,.08)}
-.lv-keybox-label{display:flex;align-items:center;gap:7px;font-size:11px;font-weight:700;letter-spacing:.06em;color:var(--dsw-alias-state-warn-primary,#d98a1a);line-height:1.4;margin-bottom:3px}
-.lv-keybox-index{display:inline-flex;align-items:center;justify-content:center;min-width:17px;height:17px;padding:0 4px;border-radius:999px;background:rgba(255,180,84,.2);font-size:10px;letter-spacing:0;color:var(--dsw-alias-state-warn-primary,#d98a1a)}
-.lv-keybox-formula{font-family:"Cambria Math","STIX Two Math","Times New Roman",Georgia,serif;font-size:17px;line-height:1.65;color:var(--dsw-alias-label-primary,#eef2f8);padding:1px 0}
-.lv-keybox-note{font-size:12.5px;line-height:1.55;color:var(--dsw-alias-label-secondary,#98a4bb);margin-top:2px}
+.lv-keybox{margin:14px 0;display:flex;flex-direction:column;align-items:center;gap:10px}
+.lv-keybox-head{display:flex;align-items:center;justify-content:center;gap:6px;font-size:11.5px;font-weight:600;letter-spacing:.04em;color:var(--dsw-alias-label-secondary,#98a4bb)}
+.lv-keybox-item{display:flex;flex-direction:column;align-items:center;text-align:center;max-width:100%;border:1px solid var(--dsw-alias-border-l2,rgba(178,192,220,.52));border-radius:8px;padding:8px 18px;background:transparent;box-shadow:none}
+.lv-keybox-label{font-size:10.5px;font-weight:650;letter-spacing:.06em;color:var(--dsw-alias-label-secondary,#98a4bb);line-height:1.4;margin-bottom:2px}
+.lv-keybox-formula{font-family:"Cambria Math","STIX Two Math","Times New Roman",Georgia,serif;font-size:19px;line-height:1.55;color:var(--dsw-alias-label-primary,#eef2f8);padding:1px 0}
+.lv-keybox-note{font-size:12px;line-height:1.5;color:var(--dsw-alias-label-secondary,#98a4bb);margin-top:3px}
 .lv-error-card{margin:16px 0;padding:12px 14px;border-radius:14px;border:1px solid rgba(229,72,77,.35);background:rgba(229,72,77,.07)}
 .lv-error-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:4px}
 .lv-error-title{font-size:14px;font-weight:650;color:var(--dsw-alias-label-primary,#eef2f8)}
@@ -445,6 +446,15 @@ window.__ModuleLoader__.load({
 .lv-figure-legend span{display:inline-flex;align-items:center;gap:6px}
 .lv-figure-legend .lv-dot{width:10px;height:10px;border-radius:3px}
 .lv-figure-caption{font-size:13px;line-height:1.55;color:var(--dsw-alias-label-secondary,#98a4bb)}
+.lv-table-stage{margin:12px 14px 0;border-radius:12px;border:1px solid rgba(118,146,214,.22);background:#0b0f17;overflow:hidden;padding:6px 6px 4px}
+.lv-table-scroll{overflow-x:auto;width:100%}
+.lv-table{width:100%;border-collapse:collapse;min-width:460px;color:#eef2f6;font-size:13.5px;line-height:1.45}
+.lv-table th,.lv-table td{padding:12px 16px;text-align:center;vertical-align:middle;border-bottom:1px solid rgba(160,175,200,.14)}
+.lv-table thead th{font-size:14px;font-weight:650;color:#f4f7fd;border-bottom:1px solid rgba(160,175,200,.28);white-space:nowrap}
+.lv-table th:first-child,.lv-table td:first-child{text-align:left;color:#d8e1f0;font-weight:500;width:28%}
+.lv-table tbody tr:last-child td{border-bottom:0}
+.lv-table .lv-math{font-size:16px}
+.lv-table-stage .lv-figure-foot{padding:8px 10px 8px}
 @media (max-width:560px){
   .lv-row{grid-template-columns:92px minmax(0,1fr) 56px;gap:8px}
   .lv-controls,.lv-head{padding-left:12px;padding-right:12px}
@@ -2616,7 +2626,59 @@ window.__ModuleLoader__.load({
     }
 
     /* ------------------------------------------------------------------ */
-    /* 11. Key boxes                                                       */
+    /* 11. Comparison table                                                */
+    /* ------------------------------------------------------------------ */
+
+    function isMathCell(text) {
+      const s = String(text == null ? '' : text)
+      if (/[\\^_=∝√∫∑πμθωαβγλρσΔ∞·×±]/.test(s)) return true
+      if (/[\u3400-\u9fff]/.test(s)) return false
+      return /[A-Za-z0-9]/.test(s)
+    }
+    function TableCell({ cell }) {
+      const isObj = cell && typeof cell === 'object' && !Array.isArray(cell)
+      const raw = isObj
+        ? (cell.formula != null ? cell.formula : (cell.text != null ? cell.text : (cell.value != null ? cell.value : '')))
+        : cell
+      const text = raw == null ? '' : String(raw)
+      const math = isObj && typeof cell.math === 'boolean' ? cell.math : isMathCell(text)
+      return math ? h(MathText, null, text) : text
+    }
+    function CompareTableVisual({ spec, t }) {
+      let columns = Array.isArray(spec.columns) ? spec.columns.slice(0, 6) : []
+      let rows = Array.isArray(spec.rows) ? spec.rows.slice(0, 14).filter((r) => Array.isArray(r)) : []
+      if (!columns.length && rows.length) {
+        columns = rows[0].slice(0, 6)
+        rows = rows.slice(1)
+      }
+      if (!columns.length) return h(ParseErrorCard, { code: JSON.stringify(spec), t })
+      const title = spec.title || L(t, 'table.title')
+      const caption = typeof spec.caption === 'string' ? spec.caption : ''
+      const head = h('tr', null, columns.map((cell, i) =>
+        h('th', { key: 'h' + i, scope: 'col' }, h(TableCell, { cell }))))
+      const body = rows.map((row, ri) => h('tr', { key: 'r' + ri },
+        columns.map((_, ci) => {
+          const cell = row[ci] != null ? row[ci] : ''
+          return ci === 0
+            ? h('th', { key: 'c' + ci, scope: 'row' }, h(TableCell, { cell }))
+            : h('td', { key: 'c' + ci }, h(TableCell, { cell }))
+        }),
+      ))
+      return h(CardShell, { title, t },
+        h('div', { className: 'lv-table-stage' },
+          h('div', { className: 'lv-table-scroll' },
+            h('table', { className: 'lv-table', 'aria-label': title },
+              h('thead', null, head),
+              h('tbody', null, body),
+            ),
+          ),
+          caption ? h('div', { className: 'lv-figure-foot' }, h('div', { className: 'lv-figure-caption' }, caption)) : null,
+        ),
+      )
+    }
+
+    /* ------------------------------------------------------------------ */
+    /* 12. Key boxes                                                       */
     /* ------------------------------------------------------------------ */
 
     function normalizeKeyBox(raw) {
@@ -2653,14 +2715,9 @@ window.__ModuleLoader__.load({
       if (!items.length) return h(ParseErrorCard, { code: raw, t })
       return h('div', { className: 'lv-keybox' },
         h('style', null, CSS),
-        h('div', { className: 'lv-keybox-head' }, h(KeyIcon), h('span', null, box.title || L(t, 'key.defaultTitle'))),
+        box.title ? h('div', { className: 'lv-keybox-head' }, h('span', null, box.title)) : null,
         items.map((it, i) => h('div', { className: 'lv-keybox-item', key: i },
-          (it.label || items.length > 1)
-            ? h('div', { className: 'lv-keybox-label' },
-                items.length > 1 ? h('span', { className: 'lv-keybox-index' }, String(i + 1)) : null,
-                it.label ? h('span', null, it.label) : (items.length > 1 ? h('span', null, L(t, 'key.step') + ' ' + (i + 1)) : null),
-              )
-            : null,
+          it.label ? h('div', { className: 'lv-keybox-label' }, it.label) : null,
           it.formula ? h('div', { className: 'lv-keybox-formula' }, h(MathText, null, it.formula)) : null,
           it.note ? h('div', { className: 'lv-keybox-note' }, h(MathText, null, it.note)) : null,
         )),
@@ -2682,6 +2739,8 @@ window.__ModuleLoader__.load({
       triangle: TriangleVisual,
       schematic: SchematicVisual,
       chargedDisk: ChargedDiskVisual,
+      compareTable: CompareTableVisual,
+      table: CompareTableVisual,
     }
 
     function VisualFenceLayer(props) {

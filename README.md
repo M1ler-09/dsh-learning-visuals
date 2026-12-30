@@ -2,10 +2,10 @@
 
 **让 DeepSeek Harness（DSH）在讲知识点、解题和复习时，自动在回答里画出可拖动的例图、可以自由绘制的示意图，并用重点方框框出关键公式。**
 
-![Version](https://img.shields.io/badge/version-1.2.0-5b8cff.svg)
+![Version](https://img.shields.io/badge/version-1.3.0-5b8cff.svg)
 ![License](https://img.shields.io/badge/license-MIT-3ecf8e.svg)
 ![DSH Plugin](https://img.shields.io/badge/DSH-plugin-6f9dff.svg)
-![Diagram types](https://img.shields.io/badge/diagrams-10%20types-9b6dff.svg)
+![Diagram types](https://img.shields.io/badge/diagrams-11%20types-9b6dff.svg)
 ![Fences](https://img.shields.io/badge/fences-visual%20%7C%20schematic%20%7C%20keybox-ffb454.svg)
 ![Build](https://img.shields.io/badge/build-no%20build-8c96aa.svg)
 ![Settings](https://img.shields.io/badge/settings-custom%20page-9b6dff.svg)
@@ -23,19 +23,19 @@
 
 | 围栏 | 写什么 | 渲染成什么 |
 |---|---|---|
-| `visual` | 单个 JSON 对象，`type` 为下文 10 种图示之一 | 带标题、深色 SVG 画板、交互控件（滑块 / 分段按钮 / 数字输入）与实时读数的卡片 |
+| `visual` | 单个 JSON 对象，`type` 为下文 11 种图示之一 | 带标题、深色 SVG 画板、交互控件（滑块 / 分段按钮 / 数字输入）与实时读数的卡片；`compareTable` 渲染为对比表格 |
 | `schematic` | JSON（可省略 `type`，直接用 `schematic` 围栏） | 可自由绘制的静态示意图，带图例与图下注释 |
-| `keybox` | JSON 对象、数组或纯文本行 | 琥珀色的“重点方框”列表，用来框出关键公式、步骤、结论与易错点 |
+| `keybox` | JSON 对象、数组或纯文本行 | GPT 风格的细边框公式重点框：居中、透明底、数学字体，用来强调最关键的公式与结论 |
 
 - **互动例图**：拖动滑块或点击按钮，曲线、阴影、向量和读数实时更新，适合在对话里演示“参数一变，结论怎么变”。
 - **自由示意图**：用 `line` / `arrow` / `polygon` / `arc` / `text` 等十种图元画出受力分析、高斯面、圆盘分割、电路、光路或几何辅助线。
-- **重点方框**：比正文更醒目地收束公式和结论，支持 Unicode 上下标与轻量 TeX 子集。
+- **重点方框**：模仿 ChatGPT 的公式重点标注——居中细边框、透明底、数学衬线字体；支持 Unicode 上下标与轻量 TeX 子集。
 - **开箱即用**：渲染层只有单个 `client.js`，无构建步骤；Host 提示词段自动注入，安装启用即生效，不需要修改 Agent 预设。关闭插件后提示词段和渲染层会一起移除，历史消息中的围栏会回退为普通代码块。
 - **不会炸页面**：JSON 非法或类型未知时显示“图示数据无法解析 / 不支持的图示类型”卡片并保留源数据，而不是让整个回答崩溃。
 
 ## 预览一览
 
-下面所有 SVG 都由本仓库的 `client.js` 在 jsdom + React 18 中实际渲染后导出（`keybox.svg` 是按重点方框样式绘制的静态展示图）。每张图自带 `#0b0f17` 深色画板背景，在 GitHub 浅色 / 深色主题下都能直接显示。点击图片可跳到对应说明。
+下面所有 SVG 都由本仓库的 `client.js` 在 jsdom + React 18 中实际渲染后导出（`keybox.svg`、`compareTable.svg` 按组件最终样式绘制/导出）。每张图自带 `#0b0f17` 深色画板背景，在 GitHub 浅色 / 深色主题下都能直接显示。点击图片可跳到对应说明。
 
 <table>
   <tr>
@@ -94,8 +94,14 @@
       <sub><code>schematic</code> · 高斯面示意图</sub>
     </td>
     <td width="50%" align="center">
-      <a href="#keybox"><img src="docs/gallery/keybox.svg" width="100%" alt="keybox 示例：关键结论"></a><br>
+      <a href="#keybox"><img src="docs/gallery/keybox.svg" width="100%" alt="keybox 示例：GPT 风格公式重点框"></a><br>
       <sub><code>keybox</code> · 重点方框</sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" width="100%" align="center">
+      <a href="#compareTable"><img src="docs/gallery/compareTable.svg" width="72%" alt="compareTable 示例：圆柱内部与外部对比表格"></a><br>
+      <sub><code>compareTable</code> · 对比表格（圆柱内部与外部）</sub>
     </td>
   </tr>
 </table>
@@ -239,16 +245,39 @@
 
 更完整的粒子与坐标示例（小车受力图、带电圆柱的高斯面）见 [`PROMPT.md`](PROMPT.md)。
 
-### <a name="keybox"></a>`keybox` · 重点方框
+### <a name="compareTable"></a>`compareTable` · 对比表格
 
-用琥珀色边框和左侧强调条框出关键公式、关键步骤、最终结论或易错点，比正文更醒目。
+把两个（或多个）并列对象放在一张表里逐行对比，例如“圆柱内部 vs 外部”“串联 vs 并联”“动量 vs 角动量”。第一列是行标签，其余列居中显示，公式单元格自动切换数学字体。
 
-- **格式**：JSON 对象 `{ "title": "...", "items": [...] }`（或 `steps`），也可以直接写数组；每项可含 `label`、`formula`、`note`，其中 `formula` 和 `note` 至少有一个。建议一个方框 1–4 项（组件最多渲染 8 项）；非 JSON 的纯文本会按行回退为公式行。
-- **公式**：优先用 Unicode 记号（`≈ ≤ ≥ ≠ π θ α μ σ ρ λ ω Δ ∮ ∫ √ × · ± ∞ →`）与 `^` / `_` 上下标（如 `t^*`、`x^2`、`f_k`）；渲染器也内置了轻量 TeX 子集（`\frac`、`\sqrt`、`\vec`、希腊字母等），但 JSON 里写反斜杠 LaTeX 容易转义出错，能不用就不用。
-- **适合讲**：关键结论、公式速查、解题步骤、易错点提醒。同一回答里最多 4 个方框，不要每一步都加框。
+![compareTable 示例：圆柱内部与外部对比](docs/gallery/compareTable.svg)
+
+- **字段**：`columns`（表头数组，第一列可留空或写“物理量”，最多 6 列）、`rows`（二维数组，每行长度与表头一致，最多 14 行）、可选 `title`、`caption`。若省略 `columns`，则把 `rows` 第一行当作表头。
+- **单元格**：默认写字符串；含 `π μ θ ω α β γ λ ρ σ Δ ∝ √ ∫ ∑ ^ _ = · × ± ∞` 等数学记号时自动用数学衬线字体，也可写成 `{"text":"...","math":true}` 强制数学样式，或 `{"formula":"..."}`。
+- **适合讲**：内部 / 外部、匀强 / 非匀强、理想 / 真实、定义式 / 决定式这类成对概念；单元格保持关键词或公式，不要把长段落塞进表格。
 
 ```json
-{"title":"关键结论","items":[{"label":"临界值","formula":"t* = invT(0.975, 15) ≈ 2.131","note":"自由度 df = n − 1 = 15"},{"label":"置信区间","formula":"x̄ ± z* · s/√n","note":"其中 s/√n 是样本均值的标准误"}]}
+{"type":"compareTable","title":"圆柱内部与外部对比","columns":["","内部 r < R","外部 r > R"],"rows":[["包围面积","πr²","πR²"],["包围电流","Jπr²","JπR²"],["磁场","μ₀Ir/(2πR²)","μ₀I/(2πr)"],["变化关系","B ∝ r","B ∝ 1/r"]],"caption":"内部 B 与 r 成正比，外部 B 与 r 成反比，在 r = R 处连续。"}
+```
+
+### <a name="keybox"></a>`keybox` · 公式重点框（GPT 风格）
+
+模仿 ChatGPT 输出公式时的重点标注：**细边框、居中、透明底、数学衬线字体**。一个方框只放最核心的公式，少而精，比正文更醒目。
+
+![keybox 示例：GPT 风格公式重点框](docs/gallery/keybox.svg)
+
+- **格式**：JSON 对象 `{ "title": "...", "items": [...] }`（或 `steps`），也可以直接写数组；每项可含 `label`、`formula`、`note`，其中 `formula` 和 `note` 至少有一个。建议一个方框只放 1 个核心公式（同组最多 2–3 项，组件最多渲染 8 项）；非 JSON 的纯文本会按行回退为公式行。
+- **风格**：不再使用琥珀色左边条和编号；标题可省略，`label`、`note` 保持简短并居中弱化显示。框内不要再写 Markdown 标题或粗体。
+- **公式**：优先用 Unicode 记号（`≈ ≤ ≥ ≠ π θ α μ σ ρ λ ω Δ ∮ ∫ √ × · ± ∞ →`）与 `^` / `_` 上下标（如 `t^*`、`x^2`、`f_k`）；渲染器也内置了轻量 TeX 子集（`\frac`、`\sqrt`、`\vec`、希腊字母等），但 JSON 里写反斜杠 LaTeX 容易转义出错，能不用就不用。
+- **适合讲**：最关键的一条公式、核心结论、最终答案或高频易错关系。同一回答最多 4 个方框，普通中间步骤用正文说明即可。
+
+```json
+{"items":[{"formula":"t* = invT(0.975, 15) ≈ 2.131","note":"自由度 df = n − 1 = 15"}]}
+```
+
+同组公式（例如刚体定轴转动的三个核心式子）可以放在同一个方框里：
+
+```json
+{"items":[{"formula":"v_CM = ωR"},{"formula":"a_CM = αR"},{"formula":"L = Iω"}]}
 ```
 
 ## 组合示例：讲清 95% 置信区间
@@ -299,8 +328,8 @@
 
 插件由三部分组成：
 
-1. **Host 提示词段**（`index.js` → `config.js` / `prompt.js` / `PROMPT.md`）：通过 `systemPrompt.section` 把图示规格、JSON 字段与组合示例注入系统提示词，告诉模型何时以及如何输出 `visual` / `schematic` / `keybox` 围栏；`maxVisuals`、`maxKeyboxes`、`preferSchematic` 和渲染开关会动态改写提示词。
-2. **Client 渲染层**（`client.js`）：通过 `window.__ModuleLoader__` 注册，向 `conversation.chat.markdown.fence` 槽位注册 `visual`、`keybox`、`schematic` 三个围栏渲染器。围栏内 JSON 合法时渲染对应组件；否则显示解析错误卡片并保留源数据。关闭某类渲染后，对应围栏自动回退为普通代码块。
+1. **Host 提示词段**（`index.js` → `config.js` / `prompt.js` / `PROMPT.md`）：通过 `systemPrompt.section` 把图示规格、JSON 字段与组合示例注入系统提示词，告诉模型何时以及如何输出 `visual`（含 `compareTable` 表格）/ `schematic` / `keybox` 围栏；`maxVisuals`、`maxKeyboxes`、`preferSchematic` 和渲染开关会动态改写提示词。
+2. **Client 渲染层**（`client.js`）：通过 `window.__ModuleLoader__` 注册，向 `conversation.chat.markdown.fence` 槽位注册 `visual`、`keybox`、`schematic` 三个围栏渲染器；`visual` 下支持 10 种互动图示与 `compareTable` 对比表格。围栏内 JSON 合法时渲染对应组件；否则显示解析错误卡片并保留源数据。关闭某类渲染后，对应围栏自动回退为普通代码块。
 3. **设置页与更新检查**（`client.js` 内）：向 `plugins.row.config` 与 `plugins.bundle.config` 注册自定义设置页面，通过 DSH 的 `configForms` 读写 `.volatile()` 配置；页面内置 GitHub Releases 更新检查。
 
 普通代码块、数学块、diff 块和其他语言的围栏不受影响。图示颜色使用自带的深色绘图板（`#0b0f17` 舞台）以保证可读性，外围卡片、标题和控件颜色跟随 DSH 主题变量。
@@ -312,8 +341,8 @@ dsh-learning-visuals/
 ├─ index.js              # Host 入口：Config schema + learning-visuals:style 提示词段
 ├─ config.js             # 配置默认值、归一化与动态提示词拼装
 ├─ prompt.js             # 读取 PROMPT.md 并导出 PROMPT 文本
-├─ PROMPT.md             # 给模型的 visual / schematic / keybox 规格说明与示例
-├─ client.js             # Client 渲染层：10 种图示 + keybox + 设置页 + 更新检查（无构建步骤）
+├─ PROMPT.md             # 给模型的 visual / schematic / compareTable / keybox 规格说明与示例
+├─ client.js             # Client 渲染层：10 种互动图示 + 对比表格 + keybox + 设置页 + 更新检查（无构建步骤）
 ├─ cordis.patch.yml      # DSH bundle 声明（insert: learning-visuals）
 ├─ package.json          # exports / dsh.bundle / dsh.client 声明
 ├─ locale/
@@ -324,7 +353,7 @@ dsh-learning-visuals/
 │  ├─ DETAIL.md          # 插件详情页展示（引用 preview.svg）
 │  ├─ DETAIL.zh.md       # 中文详情页展示
 │  ├─ preview.svg        # 插件详情页预览图
-│  └─ gallery/           # README 展示图（12 张独立 SVG）
+│  └─ gallery/           # README 展示图（13 张独立 SVG）
 ├─ test-math.cjs         # 统计分布与表达式解析单元测试
 ├─ LICENSE               # MIT
 └─ README.md
@@ -345,7 +374,7 @@ npm test
 - t 分布：`tCdf(2.1314495, 15) ≈ 0.975`、`invT(0.975, 15) ≈ 2.1314495`、`invT(0.975, 1) ≈ 12.7062` 等；
 - 表达式解析：`x*(1-x)`、`a*x^2 + sin(pi*x) - 2`、隐式乘法 `2x + 3(x-1)`，以及非法输入的错误处理。
 
-修改 `client.js` 的渲染或数学逻辑后，建议再做一次 DOM 冒烟测试：在 jsdom + React 18 中通过 `window.__ModuleLoader__` 加载 `client.js`，逐类型渲染并断言关键标签、滑块交互与错误卡片。本 README 的 `docs/gallery/*.svg` 即由该流程从真实组件渲染导出（`keybox.svg` 为按重点方框样式绘制的静态展示图），可用于人工对照。
+修改 `client.js` 的渲染或数学逻辑后，建议再做一次 DOM 冒烟测试：在 jsdom + React 18 中通过 `window.__ModuleLoader__` 加载 `client.js`，逐类型渲染并断言关键标签、滑块交互与错误卡片。本 README 的 `docs/gallery/*.svg` 即由该流程从真实组件渲染导出（`keybox.svg`、`compareTable.svg` 为按组件最终样式绘制的静态展示图），可用于人工对照。
 
 ## 设置与更新检查
 
@@ -354,7 +383,7 @@ npm test
 | 设置项 | 作用 |
 |---|---|
 | 注入学习提示词 | Host 是否向模型注入图解学习提示词；关闭后模型不再自动输出新图 |
-| 渲染互动例图 | 控制 `normal` / `critical` / `interval` / `plot` / `incline` / `gaussCylinder` / `unitCircle` / `triangle` / `chargedDisk` |
+| 渲染例图与表格 | 控制 `normal` / `critical` / `interval` / `plot` / `incline` / `gaussCylinder` / `unitCircle` / `triangle` / `chargedDisk` / `compareTable` |
 | 渲染静态示意图 | 控制 `schematic` 类型与 schematic 简写围栏 |
 | 渲染重点方框 | 控制 `keybox` 围栏 |
 | 每次最多图示数 | 1–4，写入提示词约束（默认 2） |
@@ -364,7 +393,7 @@ npm test
 
 关闭某类渲染后，已有或新输出的对应围栏会回退为普通代码块（源 JSON 仍可查看）。点“恢复默认”会清除用户覆盖值，恢复 schema 默认配置。
 
-**自检更新**：设置页会显示当前版本（`v1.2.0`）。开启自动检查或点击“检查更新”后，前端会请求
+**自检更新**：设置页会显示当前版本（`v1.3.0`）。开启自动检查或点击“检查更新”后，前端会请求
 `https://api.github.com/repos/M1ler-09/dsh-learning-visuals/releases/latest`，比较最新 tag 与当前版本，并显示以下状态之一：
 
 - 已是最新版本

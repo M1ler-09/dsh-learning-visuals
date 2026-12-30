@@ -70,7 +70,7 @@ export function buildPrompt(base, rawConfig) {
     )
   }
   const disabled = []
-  if (!cfg.renderInteractive) disabled.push('互动例图')
+  if (!cfg.renderInteractive) disabled.push('互动例图与对比表格')
   if (!cfg.renderSchematic) disabled.push('静态示意图（schematic）')
   if (!cfg.renderKeybox) disabled.push('重点方框（keybox）')
   if (disabled.length) {

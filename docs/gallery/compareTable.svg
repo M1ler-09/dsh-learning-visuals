@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="430" viewBox="0 0 900 430" role="img" aria-label="compareTable 示例：圆柱内部与外部对比">
+  <rect x="0" y="0" width="900" height="430" rx="20" fill="#0b0f17"/>
+  <g font-family="Inter, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', system-ui, sans-serif">
+    <text x="70" y="64" fill="#f4f7fd" font-size="21" font-weight="650"></text>
+    <text x="470" y="64" fill="#f4f7fd" font-size="21" font-weight="650" text-anchor="middle">内部 r &lt; R</text>
+    <text x="730" y="64" fill="#f4f7fd" font-size="21" font-weight="650" text-anchor="middle">外部 r &gt; R</text>
+    <line x1="50" y1="90" x2="850" y2="90" stroke="#a0afc8" stroke-opacity=".28" stroke-width="1.5"/>
+
+    <text x="70" y="132" fill="#d8e1f0" font-size="19" font-weight="500">包围面积</text>
+    <text x="470" y="132" fill="#f3f6fc" font-size="23" text-anchor="middle" font-family="Cambria Math, 'STIX Two Math', 'Times New Roman', Georgia, serif">πr²</text>
+    <text x="730" y="132" fill="#f3f6fc" font-size="23" text-anchor="middle" font-family="Cambria Math, 'STIX Two Math', 'Times New Roman', Georgia, serif">πR²</text>
+    <line x1="50" y1="160" x2="850" y2="160" stroke="#a0afc8" stroke-opacity=".14" stroke-width="1.2"/>
+
+    <text x="70" y="196" fill="#d8e1f0" font-size="19" font-weight="500">包围电流</text>
+    <text x="470" y="196" fill="#f3f6fc" font-size="23" text-anchor="middle" font-family="Cambria Math, 'STIX Two Math', 'Times New Roman', Georgia, serif">Jπr²</text>
+    <text x="730" y="196" fill="#f3f6fc" font-size="23" text-anchor="middle" font-family="Cambria Math, 'STIX Two Math', 'Times New Roman', Georgia, serif">JπR²</text>
+    <line x1="50" y1="224" x2="850" y2="224" stroke="#a0afc8" stroke-opacity=".14" stroke-width="1.2"/>
+
+    <text x="70" y="260" fill="#d8e1f0" font-size="19" font-weight="500">磁场</text>
+    <text x="470" y="260" fill="#f3f6fc" font-size="23" text-anchor="middle" font-family="Cambria Math, 'STIX Two Math', 'Times New Roman', Georgia, serif">μ₀Ir/(2πR²)</text>
+    <text x="730" y="260" fill="#f3f6fc" font-size="23" text-anchor="middle" font-family="Cambria Math, 'STIX Two Math', 'Times New Roman', Georgia, serif">μ₀I/(2πr)</text>
+    <line x1="50" y1="288" x2="850" y2="288" stroke="#a0afc8" stroke-opacity=".14" stroke-width="1.2"/>
+
+    <text x="70" y="324" fill="#d8e1f0" font-size="19" font-weight="500">变化关系</text>
+    <text x="470" y="324" fill="#f3f6fc" font-size="23" text-anchor="middle" font-family="Cambria Math, 'STIX Two Math', 'Times New Roman', Georgia, serif">B ∝ r</text>
+    <text x="730" y="324" fill="#f3f6fc" font-size="23" text-anchor="middle" font-family="Cambria Math, 'STIX Two Math', 'Times New Roman', Georgia, serif">B ∝ 1/r</text>
+
+    <text x="450" y="386" fill="#8fa0bc" font-size="15" text-anchor="middle">内部 B ∝ r；外部 B ∝ 1/r；在 r = R 处连续。</text>
+  </g>
+</svg>
